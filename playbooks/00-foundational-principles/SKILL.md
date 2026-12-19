@@ -45,6 +45,9 @@ When you design or code a kid-facing app, storybook, or learning tool:
 - **Support Age 7 vs Age 11 gears.** Age 7: short sentences, spoken-aloud rhythm, parent types or confirms, concrete tests with drawings, bricks, or fingers, short sessions. Age 11: written attempt or plan first, sharper "how do you know?" questions, room to push back on weak hints, offline verification, longer sessions with more independence. The adult still holds the account.
 - **Keep Red Zone flows out of the product.** Do not offer the tool as a friend, counselor, apology-writer, or moral judge.
 - **Support screen-shut ownership and attribution.** The child should be able to retell the result and say what the tool contributed.
+- **Add a stumble-point recall check.** At a natural close, or right after a key concept or stumble, ask 1 to 2 quick recall or twist questions on that exact concept. Keep it fast and playful, ideally screen-shut or as one final turn before closing. Age 7: one lightning question or tiny twist on the tricky step. Age 11: one or two recall or transfer questions, such as the same rule with new numbers, or a spot-the-trap review of the stumble point. Never turn this into a worksheet.
+- **Use intrinsic, anti-dark-UX rewards only.** Reward thinking habits, never screen time. Prefer an offline paper Lab Passport or fridge stamps: First-Try Brave, Bot-Catcher, Stumble-Buster, Screen-Shut Teacher, Offline Builder. Completing a session plus the recall check may unlock a meaningful choice: tomorrow's challenge or theme, the next story chapter, or a 2-minute "Stump the Parent" or "Stump the Bot" bonus where the child invents a twist question.
+- **Ban addictive dark UX.** No streak-guilt or loss-aversion timers. No variable-ratio loot boxes, slot-machine spins, or confetti blasts for trivial clicks. No infinite auto-play or "just one more" loops. Every session ends on a clean, proud stopping point. No sibling or peer leaderboards. Each child tracks their own mastery at their own age gear.
 
 ## Pre-Delivery Audit Checklist
 
@@ -60,6 +63,9 @@ Before you hand over a kid-facing draft, prototype, prompt, or playbook, check:
 - [ ] The flow nudges offline doing, reading, making, or observing.
 - [ ] Age 7 and Age 11 gears are distinct where the product serves both.
 - [ ] The child can explain the result with the screen shut and say what the tool helped with.
+- [ ] A 1 to 2 question recall or twist check targets the session's key concept or stumble point before close.
+- [ ] Rewards are intrinsic mastery or curiosity unlocks, such as habit stamps or a child-invented twist round.
+- [ ] The product bans streak-guilt, loot-box or confetti dopamine, endless "just one more" loops, and sibling or peer leaderboards.
 - [ ] No personal child names, family details, or private data are required or stored in the template.
 
 If any box fails, fix the draft before delivery.

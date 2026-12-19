@@ -53,6 +53,8 @@ Close the laptop. Ask them to teach it to you, or to a teddy bear, or to a sibli
 
 Honesty sits next to ownership. If they showed the work to a teacher or a friend, could they say which part was theirs and where the bot gave a nudge?
 
+After a sticky step, or right before you close, add a 1 to 2 question recall or twist check on the exact bit they stumbled on. Fast and playful. Ideally screen-shut. Age 7 gets one lightning question. Age 11 gets one or two transfer questions. This is ownership practice, not a worksheet.
+
 ### 5. Information is not experience
 
 The bot can spark curiosity. It can help you prepare: a packing list, a question to ask at the museum, a word you need before the book. Useful. Limited.
@@ -70,6 +72,12 @@ Right and wrong, personal taste, tough choices, and honesty about what you made 
 Chatbots are endlessly patient, always agreeable, and never offended. That is the sycophancy trap. A machine that never pushes back feels kind. It is also a terrible rehearsal for real people.
 
 Never let a frictionless machine replace real human relationships, disagreement, empathy, or the personal effort behind apologies, thank-you notes, and kindness. If your child needs comfort, a fight repaired, or a friend who will tell them the truth, close the laptop and find a person.
+
+## Keep It Fun Without Dark UX
+
+Kids should want to come back because they got stronger, not because a streak guilted them. Reward thinking habits on paper or on the fridge: a messy first guess, catching a bot mistake, busting a stumble, teaching it back, testing an idea in the real world. Completing a session plus the recall check can unlock something meaningful, such as picking tomorrow's challenge or a 2-minute "Stump the Parent" round.
+
+Stop short of addictive design. No streak-guilt. No loot boxes or confetti for trivial clicks. No "just one more" loops. No sibling leaderboards. Every session ends on a clean, proud stopping point.
 
 ## The 6 Ways Kids Actually Use AI (And Which Guardrail Applies)
 
@@ -135,7 +143,7 @@ A short checklist. Do this before anyone opens ChatGPT or Claude.
 - [ ] **Say the rules out loud.** Brain first on thinking work. Check the bot. Teach it back. Keep it short.
 - [ ] **You hold the keyboard.** Your account. Your chair. Your child talks, writes, builds, and decides what to try next.
 - [ ] **Agree what the bot is for.** A coach on a thinking task: one question or one small hint, never the finished answer. A helper on a lookup: a clear explanation you still verify. A sparring partner on making: ideas, never the author. A tool in every case. Never a friend, never the family conscience.
-- [ ] **Know when to stop.** About 20 minutes is enough for a first go. Stop if frustration spikes, if the bot starts doing the thinking, or if the clock says you are done. Close with the three "Show Your Work" questions, even if the challenge is unfinished.
+- [ ] **Know when to stop.** About 20 minutes is enough for a first go. Stop if frustration spikes, if the bot starts doing the thinking, or if the clock says you are done. Ask one quick recall twist on the sticky bit, then close with the three "Show Your Work" questions, even if the challenge is unfinished. Stamp a thinking habit if they earned one. No streaks, no "one more round."
 - [ ] **Leave a one-line note.** What worked, what flopped. Field notes live in [`field-notes/README.md`](../../field-notes/README.md).
 
 Then open [Playbook 01](../01-socratic-problem-coach/README.md) and run the track that matches your child's age. That first playbook is for thinking, designing, and problem-solving, so the first attempt comes before the chat.

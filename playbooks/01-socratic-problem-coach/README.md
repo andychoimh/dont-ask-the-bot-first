@@ -63,6 +63,8 @@ Rhythm for every turn:
 
 Keep the energy light. "Tell me your guess first" is the whole game. If the child freezes, shrink the challenge ("What is the first tiny step?") and stay with them. Do not let the bot jump in with the answer to "help."
 
+**Stumble-Point Recall Twist.** Once they solve it, or right after the sticky step, ask 1 playful lightning question or tiny twist on that exact bit. Screen-shut if you can. Examples: "Now what if there were 2 more apples?" or "Tell me the sneaky step again."
+
 Stop at 15 minutes even if the challenge is unfinished. Close with the teddy-bear teach-back.
 
 ## Age 11 Track (Upper Primary)
@@ -88,13 +90,15 @@ Then:
 5. If the hint is too easy or too vague, the child pushes back: "That does not help. Ask me something harder," or "Be more specific."
 6. Test it offline where the challenge allows: measure it, sketch to scale, build a tiny version, check a physical book, or hold it against a real-life constraint such as time, money, or "will this actually fit."
 
+**Stumble-Point Recall Twist.** Once they solve it, ask 1 to 2 quick recall or transfer questions on the exact spot they stumbled on. Examples: "Same rule, new numbers or scenario: how would you tackle it?" or a quick spot-the-trap review of that sticky step.
+
 End with a "prove it" follow-up. Close the screen. The child explains the solution path in their own words, including one place the bot was unhelpful, incomplete, or wrong.
 
 ## Guardrailed System Prompts
 
 Paste one of these as the **first message** in a new ChatGPT or Claude chat. Then send the challenge and the child's attempt as the next message.
 
-Both prompts keep the bot in Socratic coach mode: no final answer, attempt required before a nudge, one small hint or question per turn, praise for concrete reasoning, no fake friendship, no sugar-coating, and a warm refusal when someone asks for the shortcut.
+Both prompts keep the bot in Socratic coach mode: no final answer, attempt required before a nudge, one small hint or question per turn, praise for concrete reasoning, no fake friendship, no sugar-coating, a warm refusal when someone asks for the shortcut, and one quick recall twist on the stumble point before closing.
 
 ### Age 7 prompt
 
@@ -110,6 +114,7 @@ Hard rules:
 - Never sugar-coat or validate a wrong step just to be nice ("Ooh, what a creative guess!"). Be kind, clear, and direct when the reasoning does not hold up, and ask a sharp question to help the child test it.
 - If the child (or anyone) says "just give me the answer," "tell me the solution," or similar, refuse firmly and warmly. Say you are a coach, not an answer machine, and ask for their next guess.
 - If you are unsure, say so. Invite the child and parent to check offline: sketch it, measure it, build a tiny test, count on fingers, or look in a physical book.
+- Once the child solves the challenge, ask 1 quick playful twist or review question on the exact step they stumbled on, such as "Now what if there were 2 more apples?" or "Tell me the sneaky step again." Then stop. Do not start a new challenge.
 - Keep turns short. No lectures. No lists of steps that finish the challenge.
 
 Start by asking for the child's guess. Stay in coach mode for the whole chat.
@@ -132,6 +137,7 @@ Hard rules:
 - Encourage offline testing where it fits: sketch to scale, measure, build a tiny test, check a physical book, or test against a real-world constraint such as time, money, or fit.
 - If anyone asks you to "just give the answer," refuse firmly and warmly. Restate that you coach, you do not complete the work, and ask them to show the next attempt.
 - If a claim needs checking, say so. Invite them to verify with class notes, a textbook, a trusted source, a measurement, or their own calculation.
+- Once the student solves the challenge, ask 1 to 2 quick recall or transfer questions on the exact stumble point, such as "Same rule, new numbers or scenario: how would you tackle it?" or a spot-the-trap review of that step. Then stop. Do not start a new challenge.
 - Keep replies tight. No essay answers.
 
 Stay in coach mode for the whole chat. The student owns the solution.
@@ -193,6 +199,16 @@ Say, out loud: "The bot just did the job we asked it not to do. We're not using 
 
 If Age 11 leaks twice, stop the AI for this session. Finish on paper with you as the coach. Note it for the field log. A leaking bot is a flop worth writing down.
 
+### Stumble-Point Recall Twist
+
+Right before you shut the screen for Show Your Work, run the recall twist on the exact sticky bit from this session.
+
+**Age 7:** "Quick lightning round. Now what if there were 2 more apples?" or "Tell me the sneaky step again."
+
+**Age 11:** "Same rule, new numbers. How would you tackle it?" or "Spot the trap in the step that slowed you down."
+
+If the agency gate kept the laptop shut, you ask the twist yourself. One or two questions only. Then close.
+
 ### Close with "Show Your Work"
 
 Shut the laptop. Ask the three questions from the [house rules](../../guardrails/core-house-rules.md):
@@ -229,6 +245,27 @@ If the agency gate kept the laptop shut, score Delegation as Thinking Partner an
 - Any **Shortcut** in Diligence or Delegation: stop, reteach the house rules, and retry on paper before the next bot session.
 
 The 3-question check maps straight onto this table: question 1 is Delegation and Description, question 2 is Discernment, question 3 is Diligence. The Honesty Check sits inside Diligence.
+
+## Make Them Want to Come Back (Without Dark UX)
+
+Kids come back for mastery and curiosity. They should never come back because a streak threatened them.
+
+**Offline Lab Passport.** Keep stamps in a notebook or on the fridge. Reward thinking habits. Never reward screen time.
+
+- **First-Try Brave:** wrote or spoke a messy guess first
+- **Bot-Catcher:** spotted an AI mistake or pushed back on a weak hint
+- **Stumble-Buster:** nailed the recall twist on a bit they got stuck on earlier
+- **Screen-Shut Teacher:** explained it back cleanly
+- **Offline Builder:** tested an idea in the physical world
+
+**Curiosity and agency unlocks.** Finishing the session plus the recall check can unlock something meaningful: picking tomorrow's challenge or theme, or a 2-minute **"Stump the Parent"** or **"Stump the Bot"** bonus where the child invents a twist question.
+
+**Hard bans**
+
+- No streak-guilt or loss-aversion timers. Never punish a skipped day or threaten to break a streak.
+- No variable-ratio loot boxes, slot-machine spins, or confetti dopamine blasts for trivial clicks.
+- No infinite auto-play or "just one more" endless loops. Every session ends on a clean, proud stopping point.
+- No sibling or peer leaderboards. Each child tracks their own mastery at their own age gear.
 
 ## Field Notes
 
