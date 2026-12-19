@@ -8,6 +8,8 @@ This is a parenting foundation. Schoolwork is one use. Curiosity, making, planni
 
 Read this once. Then run [Playbook 01: Think-First Socratic Problem Coach](../01-socratic-problem-coach/README.md).
 
+Portable agent skill: [`./SKILL.md`](./SKILL.md) is the companion file for Claude, Cursor, or any bot building or running kid-facing activities.
+
 > Status: **v0.1 draft.** These principles are ready for a first home session. They will get sharper after a real evening with real kids.
 
 ## The seven principles

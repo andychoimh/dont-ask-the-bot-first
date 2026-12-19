@@ -6,6 +6,8 @@ Read [Foundational Principles](../00-foundational-principles/README.md) once bef
 
 This playbook works for any thinking, designing, or problem-solving challenge kids care about. Schoolwork is one kind. A collapsing bridge, a homemade game rule, a pocket-money split, and a comic plot twist count too. Keep the friction: brain first, messy attempt on the table, then the bot as coach.
 
+Portable agent skill: [`./SKILL.md`](./SKILL.md) is the companion file for Claude, Cursor, or any bot building or running kid-facing activities.
+
 ## Goal
 
 Build the habit of making a first attempt, then using the bot as a question-asking coach so the child still owns the answer.
