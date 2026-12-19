@@ -2,7 +2,7 @@
 
 Each playbook is one activity you can run at home in a single sitting, usually 20 to 40 minutes. Every playbook builds on the [core house rules](../guardrails/core-house-rules.md).
 
-Playbooks 00 and 01 also ship companion skill files, [`00-foundational-principles/SKILL.md`](00-foundational-principles/SKILL.md) and [`01-socratic-problem-coach/SKILL.md`](01-socratic-problem-coach/SKILL.md), for Claude, Cursor, or any bot building or running kid-facing activities.
+Playbooks 00 and 01 also ship companion skill files, [`../skills/dont-ask-the-bot-first-principles/SKILL.md`](../skills/dont-ask-the-bot-first-principles/SKILL.md) and [`../skills/think-first-socratic-problem-coach/SKILL.md`](../skills/think-first-socratic-problem-coach/SKILL.md), for Claude, Cursor, or any bot building or running kid-facing activities.
 
 ## Standard layout
 
