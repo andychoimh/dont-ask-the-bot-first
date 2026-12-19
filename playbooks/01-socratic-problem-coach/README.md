@@ -4,6 +4,8 @@
 
 Read [Foundational Principles](../00-foundational-principles/README.md) once before the first run. Keep the [core house rules](../../guardrails/core-house-rules.md) on the table.
 
+This playbook is a thinking and reasoning activity, so keep the friction: brain first, messy attempt on paper, then the bot as coach.
+
 ## Goal
 
 Build the habit of making a first attempt, then using the bot as a question-asking coach so the child still owns the answer.
