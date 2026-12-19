@@ -1,0 +1,23 @@
+# Field Notes
+
+Honest logs from testing the playbooks at home. The flops are as useful as the wins, so we write both down.
+
+## How we log a session
+
+One file per session, named by date and playbook, for example `2026-12-20 Socratic Problem Coach Pilot 1.md`.
+
+Each log records:
+
+1. **What we tried**: the playbook, the age track, and the problem or topic.
+2. **Where the kids tried to shortcut or over-trust**: moments they wanted the answer handed over, or accepted the bot's word without checking.
+3. **How the 7-year-old and the 11-year-old reacted differently**: same activity, different ages, different surprises.
+4. **What we tweaked**: prompt changes, script changes, or rule changes we made afterwards.
+5. **Takeaway for other parents**: one or two lines another family can use.
+
+## Privacy
+
+Field notes describe what happened, not who the kids are. We keep kids' names, photos, and personal details out of public logs unless the family has agreed otherwise.
+
+## Index
+
+*No sessions logged yet. The home pilot starts with playbooks 01 and 02.*
