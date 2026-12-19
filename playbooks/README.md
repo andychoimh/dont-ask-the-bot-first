@@ -2,6 +2,8 @@
 
 Each playbook is one activity you can run at home in a single sitting, usually 20 to 40 minutes. Every playbook builds on the [core house rules](../guardrails/core-house-rules.md).
 
+Playbooks 00 and 01 also ship companion skill files, [`../skills/dont-ask-the-bot-first-principles/SKILL.md`](../skills/dont-ask-the-bot-first-principles/SKILL.md) and [`../skills/think-first-socratic-problem-coach/SKILL.md`](../skills/think-first-socratic-problem-coach/SKILL.md), for Claude, Cursor, or any bot building or running kid-facing activities.
+
 ## Standard layout
 
 Every playbook follows the same structure so parents always know where to look:
@@ -20,9 +22,10 @@ Every playbook follows the same structure so parents always know where to look:
 
 | Folder | Playbook | What it is |
 | --- | --- | --- |
-| `01-socratic-problem-coach` | **Think-First Socratic Problem Coach** | The bot helps with a problem by asking questions instead of giving answers. The child thinks first, then gets nudged. |
+| [`00-foundational-principles`](00-foundational-principles/README.md) | **Foundational Principles** | Standalone v0.1 parenting foundation: the why, before you run a first session. |
+| [`01-socratic-problem-coach`](01-socratic-problem-coach/README.md) | **Think-First Socratic Problem Coach** | The bot helps with a problem by asking questions instead of giving answers. The child thinks first, then gets nudged. |
 | `02-spot-the-ai-mistake` | **Spot-the-AI-Mistake Fact-Check Game** | The bot gives answers with hidden mistakes. Kids earn points for catching them and showing how they checked. |
 | `03-cyoa-discernment-gamebook` | **Choose-Your-Own-Adventure Discernment Gamebook** | A branching story, co-built with AI, where choices turn on when to trust, question, or ignore the bot. |
 | `04-daily-problem-planner` | **Daily-Problem Co-Planner** | Kids use AI to plan a real everyday problem (a project, a trip, a chore system) while keeping the decisions theirs. |
 
-*Planned order: pilot 01 and 02 first, then add 03 and 04.*
+*Planned order: read 00 first, then pilot 01 and 02, then add 03 and 04.*
