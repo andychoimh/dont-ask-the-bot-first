@@ -4,10 +4,11 @@
 
 A personal open-source project by Andy Choi: an AI and product dad testing real AI guardrails at home with two kids, aged 7 and 11.
 
-This repo holds three things:
+This repo holds four things:
 
 - **Family AI guardrails** you can copy, paste, and put on the fridge.
 - **Dual-age playbooks** with two tracks: early primary (around age 7) and upper primary (around age 11). Same idea, very different kids.
+- **Portable Agent Skills** for Claude, Cursor, or any bot building, coaching, or vetting kid-facing activities. Start at [`skills/README.md`](skills/README.md).
 - **Honest field notes** on what actually worked and what flopped at home. Including the times the kids outsmarted the guardrail.
 
 Most AI-for-parents advice is either a scary warning or a list of cute prompts. This is neither. It's a set of small, tested routines that help kids use AI to think harder, not less.
@@ -47,12 +48,15 @@ Details and the age-7 vs. age-11 versions are in [`guardrails/core-house-rules.m
 │   └── core-house-rules.md     # The 1-page house rules, kid-friendly 4Ds, "Show Your Work" check
 ├── playbooks/
 │   └── README.md               # Standard playbook layout and the planned v0.1 playbooks
+├── skills/
+│   └── README.md               # Portable Agent Skills and the skill quality bar
 └── field-notes/
     └── README.md               # How we log home pilot sessions
 ```
 
 - **`guardrails/`**: the core house rules and checks that every playbook builds on. Start here.
 - **`playbooks/`**: one folder per activity, each with an Age 7 track, an Age 11 track, a copy-paste prompt, a parent script, a rubric, and field notes.
+- **`skills/`**: installable Agent Skills for Claude, Cursor, or any compatible bot. See [`skills/README.md`](skills/README.md).
 - **`field-notes/`**: dated logs from testing at home, including the flops.
 
 ## License

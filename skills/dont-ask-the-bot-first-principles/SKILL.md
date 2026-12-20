@@ -4,7 +4,7 @@ description: "Apply the Don't Ask the Bot First guardrails when designing, build
 license: CC-BY-4.0
 metadata:
   author: "Andy Choi"
-  version: "0.1"
+  version: "0.1.0"
   project: "dont-ask-the-bot-first"
 ---
 

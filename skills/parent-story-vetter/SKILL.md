@@ -50,8 +50,8 @@ Overall verdict rules:
 Match script, vocabulary, and exam band to the region preset and age gear.
 
 - `SG`: MOE primary English and Chinese, P1 to P6, PSLE readiness at Age 11. Chinese uses simplified characters.
-- `HK`: EDB primary. Chinese uses traditional characters.
-- `MY`: KSSR, including SJKC Chinese where the draft is Chinese. Chinese uses simplified characters unless the parent asks otherwise.
+- `HK`: EDB primary. Chinese uses traditional characters. English stays age-fit for the gear.
+- `MY`: KSSR, including SJKC Chinese where the draft is Chinese. Chinese uses simplified characters unless the parent asks otherwise. English stays age-fit for the gear.
 - `ID`: Kurikulum Merdeka primary. Bahasa Indonesia, age-fit for the gear.
 - `TH`: Prathom primary. Thai, age-fit for the gear.
 
@@ -61,6 +61,11 @@ Check:
 - Complete word cards or glossaries when the draft claims them. Every listed word appears, with a correct child-level gloss.
 - Sentence length and vocabulary fit Age 7 or Age 11. Age 7: short spoken-aloud lines. Age 11: more reasoning talk, still readable aloud.
 - Zero slang, crude phrasing, or awkward machine translation.
+
+Singapore MOE and PSLE English, when the draft is English:
+
+- Age 7 (P1 to P3): clear natural sentences, vivid action verbs, lively dialogue, clean punctuation, and simple connectors (`because`, `however`, `suddenly`, `although`). No clunky adult jargon.
+- Age 11 (P4 to P6 / PSLE): "show, don't tell" sensory and emotional beats, precise vocabulary, and natural idioms or phrasal verbs used accurately. No purple-prose word-stuffing. Vary sentence openings. Keep narration in natural Singapore English. Allow light local flavour in dialogue only where it fits. No Singlish slang in narration.
 
 `REVISE` for fixable language, glossary, or exam-fit misses. `BLOCK` if the draft is in the wrong script for the preset and the parent has not overridden, or if crude language is aimed at the child.
 

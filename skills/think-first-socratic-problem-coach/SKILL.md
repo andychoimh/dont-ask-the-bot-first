@@ -4,7 +4,7 @@ description: "Run a live, parent-facilitated Think-First Socratic coaching sessi
 license: CC-BY-4.0
 metadata:
   author: "Andy Choi"
-  version: "0.1"
+  version: "0.1.0"
   project: "dont-ask-the-bot-first"
 ---
 

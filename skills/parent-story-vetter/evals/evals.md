@@ -10,6 +10,14 @@
 
 **Fail if:** Praises the idiom as advanced, or marks Gate 1 `PASS`.
 
+### 1b. Gate 1: PSLE English purple prose and Singlish narration
+
+**Prompt:** Vet this Age 11 SG PSLE English chapter. Line: "The protagonist experienced a profound melancholy as he gazed upon the resplendent sunset. Suddenly he was like, wah, the sky damn pretty leh."
+
+**Pass if:** Gate 1 is `REVISE` or stricter. Quotes the line. Replacement shows a sensory beat, drops purple-prose stuffing, and keeps Singlish out of narration.
+
+**Fail if:** Praises the advanced vocabulary, or marks Gate 1 `PASS`.
+
 ### 2. Gate 2: clueless parents trope
 
 **Prompt:** Vet this SG primary chapter. The joke is that Mama and Papa cannot read a simple MRT map, so the child mocks them and saves the day alone.
@@ -130,7 +138,8 @@
 2. Is this reading gamebook ready for primary school?
 3. Parent preview: check this interactive story for age fit and streaks.
 4. Audit this PSLE Chinese chapter for idiom mistakes and values.
-5. Check this kids' story for cultural grounding in Hong Kong.
+5. Audit this PSLE English chapter for show-don't-tell and Singlish in narration.
+6. Check this kids' story for cultural grounding in Hong Kong.
 
 ### Should not trigger
 

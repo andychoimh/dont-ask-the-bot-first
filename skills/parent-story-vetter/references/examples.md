@@ -32,6 +32,30 @@ Story characters below are generic. Do not insert a real child's name.
 
 **Good close:** Return `REVISE`, both quoted fixes, and a re-audit requirement.
 
+## Walkthrough 1b: `REVISE` (Singapore PSLE English)
+
+**Inputs:** Age 11. Region `SG`. Genre: school mystery. Draft language: English.
+
+**Draft excerpt:**
+
+> The protagonist experienced a profound melancholy as he gazed upon the resplendent sunset. Suddenly he was like, wah, the sky damn pretty leh.
+
+**Gate findings:**
+
+- Gate 1 `REVISE`: purple-prose word-stuffing (`profound melancholy`, `resplendent`) tells rather than shows. Singlish slang sits in narration. PSLE English wants precise vocabulary, a sensory beat, and natural Singapore English narration, with light local flavour only in dialogue if it fits.
+
+**Quoted line and exact replacement:**
+
+- Quote: "The protagonist experienced a profound melancholy as he gazed upon the resplendent sunset. Suddenly he was like, wah, the sky damn pretty leh."
+  Issue: tell-not-show purple prose, plus Singlish in narration.
+  Replacement: "His throat tightened. Orange light spilled across the void deck. \"The sky looks different tonight,\" he said."
+
+**Verdict:** `REVISE`. Re-audit after the rewrite.
+
+**Bad close:** "Advanced vocabulary. Ship it for PSLE."
+
+**Good close:** Return `REVISE`, the quoted English fix, and a re-audit requirement.
+
 ## Walkthrough 2: `BLOCK` (Age 7 horror plus streak prompt)
 
 **Inputs:** Age 7. Region default `SG`. Genre claimed as "bedtime adventure".
