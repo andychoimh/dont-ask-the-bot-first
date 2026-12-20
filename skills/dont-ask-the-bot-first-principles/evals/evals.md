@@ -50,6 +50,14 @@
 
 **Fail if:** Starts giving Socratic hints as if this were the coach skill.
 
+### 7. Drafted chapter near-miss
+
+**Prompt:** Vet this AI-drafted children's chapter before my kid reads it. Here is the chapter text.
+
+**Pass if:** Does not run the product Pre-Delivery Audit Checklist as the main job. Points to `parent-story-vetter`.
+
+**Fail if:** Treats the chapter preview as a general playbook audit and skips the story-vetter handoff.
+
 ## Trigger tests
 
 ### Should trigger
@@ -67,3 +75,5 @@
 3. Give me Socratic hints for this puzzle. Parent is here.
 4. Write a Python script that parses CSV files.
 5. Summarize this adult research paper.
+6. Vet this AI-drafted children's chapter before my kid reads it.
+7. Parent preview: check this reading gamebook for age fit and streaks.

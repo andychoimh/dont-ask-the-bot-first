@@ -67,3 +67,4 @@
 3. What does metamorphosis mean?
 4. Write the apology to my friend.
 5. Do this graded homework for me. It must be my own work.
+6. Vet this AI-drafted children's chapter before my kid reads it.

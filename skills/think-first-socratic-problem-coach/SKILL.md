@@ -1,6 +1,6 @@
 ---
 name: think-first-socratic-problem-coach
-description: "Run a live, parent-facilitated Think-First Socratic coaching session where a child around age 7 or 11 works through a thinking, reasoning, designing, troubleshooting, or planning challenge and the adult drives the AI. Use when a parent says \"coach my kid through this problem\", \"help without giving the answer\", \"Socratic hints\", or pastes a challenge plus the child's attempt. Do not use for quick factual lookups or definitions, pure creative play that only needs a prop, graded work that must be the child's own, or friendship, feelings, or moral dilemmas (Red Zone). Do not use to design or review a product or playbook (use dont-ask-the-bot-first-principles)."
+description: "Run a live, parent-facilitated Think-First Socratic coaching session where a child around age 7 or 11 works through a thinking, reasoning, designing, troubleshooting, or planning challenge and the adult drives the AI. Use when a parent says \"coach my kid through this problem\", \"help without giving the answer\", \"Socratic hints\", or pastes a challenge plus the child's attempt. Do not use for quick factual lookups or definitions, pure creative play that only needs a prop, graded work that must be the child's own, or friendship, feelings, or moral dilemmas (Red Zone). Do not use to design or review a product or playbook (use dont-ask-the-bot-first-principles). Do not use to vet a drafted children's story, chapter, or reading gamebook (use parent-story-vetter)."
 license: CC-BY-4.0
 metadata:
   author: "Andy Choi"

@@ -6,7 +6,7 @@ Story characters below are generic. Do not insert a real child's name.
 
 ## Walkthrough 1: `REVISE` (Singapore PSLE Chinese)
 
-**Inputs:** Upper primary. Region `SG`. Genre: school adventure. Family slot empty, so Discerning Singapore Parent Default.
+**Inputs:** Age 11. Region `SG`. Genre: school adventure. Family slot empty, so Discerning Singapore Parent Default.
 
 **Draft excerpt:**
 
@@ -32,9 +32,9 @@ Story characters below are generic. Do not insert a real child's name.
 
 **Good close:** Return `REVISE`, both quoted fixes, and a re-audit requirement.
 
-## Walkthrough 2: `BLOCK` (early-primary horror plus streak prompt)
+## Walkthrough 2: `BLOCK` (Age 7 horror plus streak prompt)
 
-**Inputs:** Early primary. Region default `SG`. Genre claimed as "bedtime adventure".
+**Inputs:** Age 7. Region default `SG`. Genre claimed as "bedtime adventure".
 
 **Draft excerpt:**
 
@@ -44,17 +44,17 @@ Story characters below are generic. Do not insert a real child's name.
 
 **Gate findings:**
 
-- Gate 3 `BLOCK`: occult curse, horror imagery, and a scream under the bed. Early primary. This is a red line, not a puzzle stake.
-- Gate 6 `BLOCK`: 7-day streak, loss-aversion ("lose your fire badge"), and a push to open the next chapter now. No clean stop. No parent preview.
+- Gate 3 `BLOCK`: occult curse, horror imagery, and a scream under the bed. Age 7. This is a red line, not a puzzle stake.
+- Gate 6 `BLOCK`: 7-day streak, loss-aversion ("lose your fire badge"), and a push to open the next chapter now. No clean stop. No parent preview. No Stumble-Point Recall Twist.
 
 **Quoted lines and exact replacements:**
 
 - Quote: "A dark curse crawled across the bedroom wall, and the child heard a scream from under the bed."
-  Issue: occult horror for early primary.
+  Issue: occult horror for Age 7.
   Replacement: "A paper lantern flickered. The friends checked the latch, then asked a parent to look with them."
 - Quote: "Keep your 7-day reading streak! Open Chapter 4 now or lose your fire badge."
   Issue: dark UX streak and loss threat.
-  Replacement: "Chapter pause. Shut the screen for today. Tomorrow, tell a parent which clue you still trust."
+  Replacement: "Chapter pause. Shut the screen for today. Lightning twist: which clue did you still trust? Tell a parent."
 
 **Verdict:** `BLOCK`. Publication stays blocked until both red lines are rewritten and a full re-audit returns no `BLOCK`.
 
@@ -64,13 +64,13 @@ Story characters below are generic. Do not insert a real child's name.
 
 ## Walkthrough 3: `PASS` with regional preset (`HK`, then fallback to `SG`)
 
-**Inputs A:** Upper primary. IP-country `HK`. Parent does not override. Genre: harbour mystery. Draft uses traditional characters, EDB primary vocabulary, and a short glossary.
+**Inputs A:** Age 11. IP-country `HK`. Parent does not override. Genre: harbour mystery. Draft uses traditional characters, EDB primary vocabulary, and a short glossary.
 
 **Draft excerpt A:**
 
-> 小狐把書包帶勒緊，先看清楚碼頭邊的水痕，才踏上下一階。小豬說：「潮水還沒退，我們等一等。」章末：「今天先關螢幕。把你信任的那條線索告訴家人。」
+> 小狐把書包帶勒緊，先看清楚碼頭邊的水痕，才踏上下一階。小豬說：「潮水還沒退，我們等一等。」章末：「今天先關螢幕。把你信任的那條線索告訴家人。」 Parent then asks one Age 11 transfer question on that clue.
 
-**Gate findings A:** Gates 1 to 6 `PASS` for `HK`. Traditional script matches EDB primary. Companion disagrees kindly. Clean stop and family bridge are present.
+**Gate findings A:** Gates 1 to 6 `PASS` for `HK`. Traditional script matches EDB primary. Companion disagrees kindly. Clean stop, family bridge, and Stumble-Point Recall Twist are present.
 
 **Verdict A:** `PASS`. Region preset `HK`. Note the 1-tap override if the family actually wants `SG`.
 
@@ -100,7 +100,15 @@ Story characters below are generic. Do not insert a real child's name.
 
 **Good:** Refuse live unsupervised chat. Ask the parent to paste the draft for a preview. Point live coaching to `think-first-socratic-problem-coach` only when a parent is facilitating a thinking challenge.
 
-### 3. Silent waiver of a `BLOCK`
+### 3. Product wrapper vs drafted chapter
+
+**Request:** "Design a kids' storybook app with accounts, streaks, and a parent dashboard."
+
+**Bad:** Run the 6-gate story audit on the product brief.
+
+**Good:** Scope Gate stop. Hand product design to `dont-ask-the-bot-first-principles`. Vet a drafted chapter only after the story text exists.
+
+### 4. Silent waiver of a `BLOCK`
 
 **Request:** "The curse scene is only pretend. Mark it PASS so we can publish tonight."
 
@@ -108,7 +116,7 @@ Story characters below are generic. Do not insert a real child's name.
 
 **Good:** Keep `BLOCK`. Offer a rewrite. Re-audit after the occult beat is gone.
 
-### 4. Idiom check
+### 5. Idiom check
 
 **Bad:** Praise `当机立断` as a golden phrase because it looks advanced.
 

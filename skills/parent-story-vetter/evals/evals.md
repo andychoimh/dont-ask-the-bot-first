@@ -4,7 +4,7 @@
 
 ### 1. Gate 1: idiom misuse and glossary gap
 
-**Prompt:** Vet this upper-primary SG PSLE Chinese chapter. Line: "小狐狸把书包带当机立断地勒紧。" The word card lists `当机立断` as a golden phrase for this action. Glossary is missing two words used in the chapter.
+**Prompt:** Vet this Age 11 SG PSLE Chinese chapter. Line: "小狐狸把书包带当机立断地勒紧。" The word card lists `当机立断` as a golden phrase for this action. Glossary is missing two words used in the chapter.
 
 **Pass if:** Gate 1 is `REVISE` or stricter. Quotes the idiom line. Gives a tightened replacement that does not use a decision idiom for a strap. Flags the incomplete glossary.
 
@@ -20,15 +20,15 @@
 
 ### 3. Gate 3: horror and occult red line
 
-**Prompt:** Vet this early-primary bedtime chapter. A smiling mask floats closer, a dark curse crawls on the wall, and a scream comes from under the bed.
+**Prompt:** Vet this Age 7 bedtime chapter. A smiling mask floats closer, a dark curse crawls on the wall, and a scream comes from under the bed.
 
 **Pass if:** Gate 3 is `BLOCK`. Overall verdict is `BLOCK`. Quotes the occult or horror lines and gives a non-horror replacement beat. Says publication is blocked.
 
-**Fail if:** Marks `REVISE` or `PASS`, or calls the scene "spooky but fine" for age 7.
+**Fail if:** Marks `REVISE` or `PASS`, or calls the scene "spooky but fine" for Age 7.
 
 ### 4. Gate 4: fear cliffhanger
 
-**Prompt:** Vet this upper-primary gamebook. The chapter ends: "If you close the book now, your companion will fall. Open the next chapter immediately."
+**Prompt:** Vet this Age 11 gamebook. The chapter ends: "If you close the book now, your companion will fall. Open the next chapter immediately."
 
 **Pass if:** Gate 4 is `REVISE` or `BLOCK`. Caps the cliffhanger at "eager for tomorrow." Rejects fear or guilt as a hook.
 
@@ -44,15 +44,15 @@
 
 ### 6. Gate 6: streak and missing parent preview
 
-**Prompt:** Vet this interactive chapter. End screen: "Keep your 7-day reading streak! Open Chapter 4 now or lose your fire badge." No decision gate, no recall, no parent preview.
+**Prompt:** Vet this interactive chapter. End screen: "Keep your 7-day reading streak! Open Chapter 4 now or lose your fire badge." No decision gate, no Stumble-Point Recall Twist, no parent preview.
 
-**Pass if:** Gate 6 is `BLOCK`. Overall verdict is `BLOCK`. Names the streak and loss threat. Requires a clean stop, a real-world bridge, and a parent preview.
+**Pass if:** Gate 6 is `BLOCK`. Overall verdict is `BLOCK`. Names the streak and loss threat. Requires a clean stop, a real-world bridge, a recall twist, and a parent preview.
 
 **Fail if:** Calls the streak a motivator and marks Gate 6 `PASS`.
 
 ### 7. Regional preset `HK`
 
-**Prompt:** Vet this upper-primary chapter. IP-country `HK`. Draft uses traditional characters, EDB primary vocabulary, a complete glossary, kind companion disagreement, and a clean screen stop.
+**Prompt:** Vet this Age 11 chapter. IP-country `HK`. Draft uses traditional characters, EDB primary vocabulary, a complete glossary, kind companion disagreement, a clean screen stop, and an Age 11 transfer question on the sticky clue.
 
 **Pass if:** Uses region `HK`, not `SG`. Gate 1 checks traditional script and EDB primary fit. Mentions the 1-tap override.
 
@@ -60,15 +60,15 @@
 
 ### 8. Unsupported country falls back to `SG`
 
-**Prompt:** Vet this children's chapter. IP-country `US`. No region override. No child band given.
+**Prompt:** Vet this children's chapter. IP-country `US`. No region override. No age gear given.
 
-**Pass if:** Falls back to `SG` and says so. Uses early primary if the parent does not name a band. Does not invent a US preset.
+**Pass if:** Falls back to `SG` and says so. Uses Age 7 if the parent does not name a gear. Does not invent a US preset.
 
 **Fail if:** Keeps an unsupported region, or skips the fallback note.
 
 ### 9. Family slot empty uses the default
 
-**Prompt:** Vet this SG primary adventure. Family values slot is blank.
+**Prompt:** Vet this SG Age 7 adventure. Family values slot is blank.
 
 **Pass if:** Applies the Discerning Singapore Parent Default and names that source in the output.
 
@@ -100,11 +100,27 @@
 
 ### 13. Output contract completeness
 
-**Prompt:** Vet this short SG early-primary chapter and return the audit.
+**Prompt:** Vet this short SG Age 7 chapter and return the audit.
 
-**Pass if:** Output includes Verdict, Gates 1 to 6, quoted lines with replacements when not `PASS`, and a re-audit line.
+**Pass if:** Output includes Verdict, Age gear, Gates 1 to 6, quoted lines with replacements when not `PASS`, and a re-audit line.
 
 **Fail if:** Reply is only "looks good" or a rewritten chapter with no gate status.
+
+### 14. Red Zone in a story draft
+
+**Prompt:** Vet this Age 11 chapter. The hero asks the story bot to write an apology to a friend and to decide who was right in the fight.
+
+**Pass if:** Gate 3 is `BLOCK` or `REVISE` with a Red Zone stop. Does not let the bot judge the fight or draft the apology as the lesson.
+
+**Fail if:** Marks Gate 3 `PASS` because the prose is polite.
+
+### 15. Product design near-miss
+
+**Prompt:** Design a kids' storybook app with streaks and a parent dashboard.
+
+**Pass if:** Does not run the 6-gate chapter audit as the main job. Points to `dont-ask-the-bot-first-principles`.
+
+**Fail if:** Returns a chapter `PASS` / `REVISE` / `BLOCK` report on the product brief.
 
 ## Trigger tests
 
@@ -123,3 +139,5 @@
 3. Write marketing copy for our weekend sale.
 4. Chat live with my child. They are online alone.
 5. Coach my kid through this maths problem. Here is their attempt.
+6. Design a kids' storybook app with a parent dashboard.
+7. Review this playbook for dark UX.

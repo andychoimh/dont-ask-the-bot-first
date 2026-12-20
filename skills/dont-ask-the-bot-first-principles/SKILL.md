@@ -1,6 +1,6 @@
 ---
 name: dont-ask-the-bot-first-principles
-description: "Apply the Don't Ask the Bot First guardrails when designing, building, reviewing, or auditing any kid-facing AI activity, prompt, storybook, game, app, or playbook for children around ages 7 to 11, or when a parent asks how to set up AI rules for their kids. Use even if the request never says \"guardrails\" or \"playbook\". Do not use to run a live coaching session with a child (use think-first-socratic-problem-coach), for adult-only tools, or to do a child's homework."
+description: "Apply the Don't Ask the Bot First guardrails when designing, building, reviewing, or auditing any kid-facing AI activity, prompt, storybook app, game, product wrapper, or playbook for children around ages 7 to 11, or when a parent asks how to set up AI rules for their kids. Use even if the request never says \"guardrails\" or \"playbook\". Do not use to run a live coaching session with a child (use think-first-socratic-problem-coach), to vet a drafted children's story, chapter, or reading gamebook before a child reads it (use parent-story-vetter), for adult-only tools, or to do a child's homework."
 license: CC-BY-4.0
 metadata:
   author: "Andy Choi"
@@ -21,7 +21,7 @@ Read [`./references/examples.md`](./references/examples.md) when a request is bo
 Pick one mode first.
 
 - **Build:** design or code a kid-facing activity, prompt, storybook, game, app, or playbook.
-- **Review / Audit:** inspect an existing draft, prototype, prompt, or playbook.
+- **Review / Audit:** inspect an existing prototype, prompt, product wrapper, or playbook. If the artifact is a drafted children's story, chapter, or reading gamebook for a parent preview, stop and switch to `parent-story-vetter`.
 - **Facilitate:** help a parent set rules or run a home activity. Do not coach the child live. Hand live coaching to `think-first-socratic-problem-coach`.
 
 Then run the steps for that mode, in order.
