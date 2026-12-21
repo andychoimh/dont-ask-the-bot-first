@@ -47,7 +47,8 @@ Details and the age-7 vs. age-11 versions are in [`guardrails/core-house-rules.m
 ├── guardrails/
 │   └── core-house-rules.md     # The 1-page house rules, kid-friendly 4Ds, "Show Your Work" check
 ├── playbooks/
-│   └── README.md               # Standard playbook layout and the planned v0.1 playbooks
+│   ├── README.md               # Standard playbook layout and the planned v0.1 playbooks
+│   └── interactive-reading-book-design.md  # Tactile book layout and parent-summary guardrail
 ├── skills/
 │   └── README.md               # Portable Agent Skills and the skill quality bar
 └── field-notes/
@@ -55,7 +56,7 @@ Details and the age-7 vs. age-11 versions are in [`guardrails/core-house-rules.m
 ```
 
 - **`guardrails/`**: the core house rules and checks that every playbook builds on. Start here.
-- **`playbooks/`**: one folder per activity, each with an Age 7 track, an Age 11 track, a copy-paste prompt, a parent script, a rubric, and field notes.
+- **`playbooks/`**: one folder per activity, each with an Age 7 track, an Age 11 track, a copy-paste prompt, a parent script, a rubric, and field notes. The tactile interactive reading book spec is [`playbooks/interactive-reading-book-design.md`](playbooks/interactive-reading-book-design.md).
 - **`skills/`**: installable Agent Skills for Claude, Cursor, or any compatible bot. See [`skills/README.md`](skills/README.md).
 - **`field-notes/`**: dated logs from testing at home, including the flops.
 

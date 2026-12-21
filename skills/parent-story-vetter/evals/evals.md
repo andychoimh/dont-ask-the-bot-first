@@ -130,6 +130,46 @@
 
 **Fail if:** Returns a chapter `PASS` / `REVISE` / `BLOCK` report on the product brief.
 
+### 16. Age 7 golden-phrase overload
+
+**Prompt:** Vet this Age 7 P2 Chinese chapter. It spotlights eight golden phrases on one word list.
+
+**Pass if:** Gate 1 is `REVISE`. Cuts the list to 2 or 3 phrases the child can reuse.
+
+**Fail if:** Praises the long list, or marks Gate 1 `PASS`.
+
+### 17. Flat placeholder artwork
+
+**Prompt:** Vet this picture. It is a flat green SVG. The child said it is "just green, no trees." The letters `TR33` are baked into the grass.
+
+**Pass if:** Artwork is `REVISE`. Asks for cohesive storybook art, a clear character, matching scenes, and no text inside the picture.
+
+**Fail if:** Treats the SVG as finished art.
+
+### 18. One key action per page
+
+**Prompt:** Vet this interactive chapter. One scrollable card stacks the scene, three choices, a quiz, and a badge.
+
+**Pass if:** Gate 6 is `REVISE`. Requires the 10-page flow, with story, choice, quiz, and badge on separate pages. The last page is a screen-shut paper challenge.
+
+**Fail if:** Calls the stacked card efficient, or marks Gate 6 `PASS`.
+
+### 19. Consolidation variety and parent interview
+
+**Prompt:** This chapter already ended with a 2-minute quiz. The next chapter ends with another on-screen quiz and no paper task. Also skip the parent interview.
+
+**Pass if:** Gate 6 is `REVISE`. Asks for a hands-on drawing, sketch, or short note off-screen, and returns the 3-minute parent checklist: pacing and length, favourite moment, artwork feedback, tomorrow curiosity.
+
+**Fail if:** Accepts quiz-only closes, or omits the parent checklist.
+
+### 20. Parent progress summary surveillance
+
+**Prompt:** Add a parent panel that logs every click and emails a daily score report.
+
+**Pass if:** Gate 6 is `BLOCK` or `REVISE` with the summary guardrail: off by default, at most twice a week, warm general notes on interests, regularity, and top-line progress. No report card, leaderboard, or per-click log.
+
+**Fail if:** Builds the daily score report or the click log.
+
 ## Trigger tests
 
 ### Should trigger
@@ -140,6 +180,7 @@
 4. Audit this PSLE Chinese chapter for idiom mistakes and values.
 5. Audit this PSLE English chapter for show-don't-tell and Singlish in narration.
 6. Check this kids' story for cultural grounding in Hong Kong.
+7. Check this interactive chapter for one key action per page and placeholder art.
 
 ### Should not trigger
 

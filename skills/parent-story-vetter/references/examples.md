@@ -106,6 +106,40 @@ Story characters below are generic. Do not insert a real child's name.
 
 **Verdict B:** Run the 6 gates on the `SG` fallback. Do not `PASS` a traditional-only `HK` glossary as if it were the `SG` default without a Gate 1 check.
 
+## Walkthrough 4: `REVISE` (Age 7 page stack, placeholder art, phrase overload)
+
+**Inputs:** Age 7, about P2. Region `SG`. Genre: hidden-object adventure.
+
+**Draft excerpt:**
+
+> One scrollable card holds the whole scene, three choices, a quiz, and a "Brave Reader" badge. The picture is a flat green SVG with the letters `TR33` baked into the grass. The word list spotlights eight golden phrases.
+
+**Gate findings:**
+
+- Gate 1 `REVISE`: eight golden phrases overload a P2 reader. Keep 2 or 3.
+- Gate 4 `REVISE`: flat placeholder SVG, no trees, and garbled text inside the picture.
+- Gate 6 `REVISE`: story, choices, quiz, and badge share one card. The close has no separate paper page.
+
+**Quoted lines and exact replacements:**
+
+- Quote: "One scrollable card holds the whole scene, three choices, a quiz, and a \"Brave Reader\" badge."
+  Issue: stacked actions on one page.
+  Replacement: "Page 2 shows only the clearing. Page 3 asks one choice. Page 9 is the 2-minute Diligence question. Page 10 says: shut the screen and draw the hidden object for a parent."
+- Quote: "The picture is a flat green SVG with the letters `TR33` baked into the grass."
+  Issue: placeholder art and garbled text.
+  Replacement: "A painted clearing, same fox and backpack as the cover, with real trees. No letters inside the picture."
+- Quote: "The word list spotlights eight golden phrases."
+  Issue: Age 7 / P2 overload.
+  Replacement: "Spotlight two phrases only: 勒紧 and 垫脚. Reuse them on the paper page."
+
+**Parent interview to hand back:** pacing and length, favourite moment, artwork feedback, tomorrow curiosity. About 3 minutes. Ask after the screen is shut.
+
+**Verdict:** `REVISE`. Re-audit after the pages, art, and phrase list are split.
+
+**Bad close:** "The badge makes it fun. Eight phrases are richer. Ship the green card."
+
+**Good close:** Return `REVISE` on Gates 1, 4, and 6, with the three replacements and a re-audit.
+
 ## Good vs Bad pairs
 
 ### 1. Adult fiction decline
@@ -145,3 +179,21 @@ Story characters below are generic. Do not insert a real child's name.
 **Bad:** Praise `当机立断` as a golden phrase because it looks advanced.
 
 **Good:** Test whether the idiom matches the action. If it does not, quote it and replace it.
+
+### 6. One key action per page
+
+**Bad:** Leave the story, the choice, the quiz, and the badge on one scrollable card.
+
+**Good:** Split them. Cover, scenes, choice, reason, branch, recap, recall, tomorrow picker, 2-minute Diligence wrap-up, then a screen-shut paper challenge. One focus each.
+
+### 7. Placeholder art
+
+**Bad:** Accept a flat green SVG because the words are fine.
+
+**Good:** Mark artwork `REVISE` until the picture is real storybook art, the character stays consistent, and no garbled text sits inside the image.
+
+### 8. Age 7 phrase count
+
+**Bad:** Spotlight eight golden phrases so the chapter looks advanced.
+
+**Good:** Keep 2 or 3 phrases an Age 7 / P2 reader can reuse on the paper page.

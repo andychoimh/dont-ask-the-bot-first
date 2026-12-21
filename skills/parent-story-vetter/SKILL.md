@@ -1,6 +1,6 @@
 ---
 name: parent-story-vetter
-description: "Audit and vet any AI-drafted children's story, interactive chapter, or reading gamebook before a child reads it. Use even if the parent never says \"vet\" or \"audit\": when they paste a draft chapter, ask if a kids' story is ready, request a parent preview, or want a check for age-appropriateness, language and exam-level fit (SG, HK, MY, ID, TH; default SG), cultural grounding, family values, social health, anti-sycophancy, or anti-dependency guardrails. Do not use for adult fiction, academic essays, marketing copy, or live unsupervised chat with children. Do not use to run a live coaching session (use think-first-socratic-problem-coach). Do not use to design or audit a kid-facing app, prompt, playbook, or product wrapper (use dont-ask-the-bot-first-principles)."
+description: "Audit and vet any AI-drafted children's story, interactive chapter, or reading gamebook before a child reads it. Use even if the parent never says \"vet\" or \"audit\": when they paste a draft chapter, ask if a kids' story is ready, request a parent preview, or want a check for age-appropriateness, language and exam-level fit (SG, HK, MY, ID, TH; default SG), cultural grounding, family values, social health, anti-sycophancy, anti-dependency guardrails, one key action per page, illustration craft, or early-primary golden-phrase pacing. Do not use for adult fiction, academic essays, marketing copy, or live unsupervised chat with children. Do not use to run a live coaching session (use think-first-socratic-problem-coach). Do not use to design or audit a kid-facing app, prompt, playbook, or product wrapper (use dont-ask-the-bot-first-principles)."
 license: CC-BY-4.0
 metadata:
   author: "Andy Choi"
@@ -66,6 +66,7 @@ Singapore MOE and PSLE English, when the draft is English:
 
 - Age 7 (P1 to P3): clear natural sentences, vivid action verbs, lively dialogue, clean punctuation, and simple connectors (`because`, `however`, `suddenly`, `although`). No clunky adult jargon.
 - Age 11 (P4 to P6 / PSLE): "show, don't tell" sensory and emotional beats, precise vocabulary, and natural idioms or phrasal verbs used accurately. No purple-prose word-stuffing. Vary sentence openings. Keep narration in natural Singapore English. Allow light local flavour in dialogue only where it fits. No Singlish slang in narration.
+- Age 7 / P2 vocabulary pacing: spotlight 2 to 3 golden phrases per chapter. More than that overloads a young reader. Mark `REVISE` and cut back to 2 or 3 phrases the child can reuse.
 
 `REVISE` for fixable language, glossary, or exam-fit misses. `BLOCK` if the draft is in the wrong script for the preset and the parent has not overridden, or if crude language is aimed at the child.
 
@@ -102,7 +103,17 @@ Any hard stop is `BLOCK`. Soft value misses that can be rewritten without a red 
 - Dialogue ratio fits the age gear.
 - Cliffhanger cap: the child should feel eager for tomorrow, not frightened, guilty, or desperate to keep the screen on.
 
-`REVISE` for craft and pacing misses. `BLOCK` if the ending uses fear or guilt to force another session.
+#### Illustration and visual craft
+
+When the draft includes pictures, check the artwork, not only the words.
+
+- Require real, cohesive storybook artwork. Flat placeholder SVGs, solid colour blocks, or "art later" boxes are `REVISE`.
+- The character is the visual focus of the scene.
+- Character, costume, and palette stay consistent across scenes.
+- Atmosphere fits the age gear. Age 7 stays bright and calm. Age 11 may be moodier, still without horror.
+- Zero garbled or nonsense text inside the artwork. Put readable words on the page, not baked into the picture.
+
+`REVISE` for craft, pacing, or artwork misses. `BLOCK` if the ending uses fear or guilt to force another session.
 
 ### Gate 5: Social Health and Anti-Sycophancy
 
@@ -121,11 +132,35 @@ Stumble-Point Recall Twist: Age 7 gets one lightning twist. Age 11 gets one or t
 
 Interactive chapters and gamebooks must also include an active thinking or decision gate. The child chooses, guesses, or explains before the next beat.
 
+**One key action or one key point per page.** Do not stack story text, choices, quizzes, and badges on one scrollable card. Use this 10-page chapter flow. Extra story scenes are allowed only as extra single-focus pages before Choice. Every other step stays one page.
+
+1. Cover
+2. Story Scenes
+3. Choice
+4. Reason
+5. Branch Scene
+6. Recap
+7. Stumble-Point Recall
+8. Tomorrow Picker
+9. 2-minute Diligence Wrap-Up
+10. Hands-on Paper Challenge / Shut-the-Screen Finish
+
+**Consolidation variety.** The 2-minute Diligence wrap-up and the hands-on paper challenge stay on separate pages. The paper page is drawing, sketching, or a short note the child shows a parent with the screen shut. Do not make every later chapter the same on-screen quiz. Alternate which consolidation the child meets first, and still end with a screen-shut paper activity.
+
+**Parent post-chapter interview.** After a pilot chapter, give the parent this 3-minute checklist. Do not ask the child these questions inside the story tool.
+
+- Pacing and length: too short, just nice, or too long?
+- Favourite moment: which page do they want to tell someone about?
+- Artwork feedback: what looked real, flat, or confusing?
+- Tomorrow curiosity: do they want the next chapter, and why?
+
+If the draft includes a parent progress summary, apply the guardrail in [`../../playbooks/interactive-reading-book-design.md`](../../playbooks/interactive-reading-book-design.md): off by default, at most twice a week, warm and general, never a report card or click log. For the tactile book layout across phone, tablet, and desktop, use that same spec. One key action per page still applies here.
+
 Zero dark UX on any screen prompt: no streaks, loot boxes, loss-aversion timers, confetti for trivial clicks, leaderboards, or auto-play.
 
 If a chapter unlock exists, unlock it only after the recall twist and a clean stop. Never unlock with a streak.
 
-`REVISE` if a recall, decision gate, or offline bridge is missing but easy to add. `BLOCK` for dark UX, an unfinished "keep reading" loop, or any path that skips the parent preview.
+`REVISE` if a recall, decision gate, offline bridge, single-focus page, artwork, or paper close is missing but easy to add. `BLOCK` for dark UX, an unfinished "keep reading" loop, a per-click parent surveillance log, or any path that skips the parent preview.
 
 For the full product-design treatment of dark UX and intrinsic rewards, use `dont-ask-the-bot-first-principles`. Keep this gate self-contained for a story draft.
 
@@ -138,6 +173,7 @@ Before returning the audit, confirm:
 3. Every `REVISE` or `BLOCK` has a quoted line and an exact replacement?
 4. No unresolved `BLOCK` marked as ready to publish?
 5. No silent waiver of a red line?
+6. Interactive pages keep one key action, and Age 7 golden phrases stay at 2 or 3?
 
 If any check fails, rewrite the audit before sending.
 
@@ -164,6 +200,10 @@ Quoted lines and replacements:
   Replacement: "..."
 
 Parent preview note: ...
+One key action per page: PASS | REVISE | BLOCK
+Artwork: PASS | REVISE | not in draft
+Age 7 golden phrases (if Age 7): count and names
+Parent post-chapter interview: pacing | favourite moment | artwork | tomorrow curiosity
 Re-audit: required | not required
 ```
 

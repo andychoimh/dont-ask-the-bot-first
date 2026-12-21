@@ -20,4 +20,6 @@ Field notes describe what happened, not who the kids are. We keep kids' names, p
 
 ## Index
 
-*No sessions logged yet. The home pilot starts with playbooks 01 and 02.*
+| Date | Note | Verdict |
+| --- | --- | --- |
+| 2026-12-21 | [Interactive Reading Book Pilot 1](2026-12-21%20Interactive%20Reading%20Book%20Pilot%201.md) | Mixed. Age 7 hidden-object chapter: pacing landed, placeholder art did not, paper drawing did. |

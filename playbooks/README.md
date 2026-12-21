@@ -4,6 +4,8 @@ Each playbook is one activity you can run at home in a single sitting, usually 2
 
 Playbooks 00 and 01 also ship companion skill files, [`../skills/dont-ask-the-bot-first-principles/SKILL.md`](../skills/dont-ask-the-bot-first-principles/SKILL.md) and [`../skills/think-first-socratic-problem-coach/SKILL.md`](../skills/think-first-socratic-problem-coach/SKILL.md), for Claude, Cursor, or any bot building or running kid-facing activities. Parent preview of a drafted children's story, interactive chapter, or reading gamebook uses [`../skills/parent-story-vetter/SKILL.md`](../skills/parent-story-vetter/SKILL.md).
 
+The reusable layout for an interactive reading book, including the optional parent progress summary, is in [`interactive-reading-book-design.md`](interactive-reading-book-design.md).
+
 ## Standard layout
 
 Every playbook follows the same structure so parents always know where to look:
