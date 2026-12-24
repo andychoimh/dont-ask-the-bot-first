@@ -6,7 +6,7 @@
 - **Time:** ~XX min | **Verdict:** Worked / Mixed / Flopped
 
 ## 1. What we tried
-(1–2 lines on the setup and which prompt/track we ran.)
+(1 to 2 lines on the setup and which prompt/track we ran.)
 
 ## 2. Shortcuts & over-trust
 (Where did they try to hand the thinking to the bot, or believe it too fast? Exact quotes are gold.)

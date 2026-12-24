@@ -15,6 +15,18 @@ Most AI-for-parents advice is either a scary warning or a list of cute prompts. 
 
 > Status: **v0.1 in progress.** Everything here is a draft until it survives a real evening with real kids.
 
+## Start here as a parent (ChatGPT or Claude)
+
+You do not need to install anything or know how to code.
+
+1. Read the [core house rules](guardrails/core-house-rules.md) once. They take two minutes.
+2. Open [Playbook 01: Think-First Socratic Problem Coach](playbooks/01-socratic-problem-coach/README.md) and scroll to **Guardrailed System Prompts**.
+3. Copy the Age 7 or Age 11 prompt and paste it as the first message in a new ChatGPT or Claude chat.
+4. Your child tries the challenge on paper first. Then send the challenge and your child's attempt as the next message.
+5. You hold the keyboard and sit beside your child the whole time.
+
+One heads-up: the `skills/` folder is for AI-agent power users who set up Claude, Cursor, or another bot. As a parent, paste the playbook prompts, not a `SKILL.md` file. Those files point to companion files that a normal chat window cannot open.
+
 ## Parent-as-facilitator
 
 Every playbook assumes **a parent runs the AI on their own account, sitting next to their child.**
@@ -44,15 +56,38 @@ Details and the age-7 vs. age-11 versions are in [`guardrails/core-house-rules.m
 ├── README.md
 ├── LICENSE
 ├── .gitignore
+├── .github/
+│   └── workflows/
+│       ├── hygiene.yml                          # Checks every push and pull request for dashes, private notes, and leaked tokens
+│       └── hygiene-check.mjs                    # The check script the hygiene workflow runs
 ├── guardrails/
-│   └── core-house-rules.md     # The 1-page house rules, kid-friendly 4Ds, "Show Your Work" check
+│   └── core-house-rules.md                      # The 1-page house rules, kid-friendly 4Ds, "Show Your Work" check
 ├── playbooks/
-│   ├── README.md               # Standard playbook layout and the planned v0.1 playbooks
-│   └── interactive-reading-book-design.md  # Tactile book layout and parent-summary guardrail
+│   ├── README.md                                # Standard playbook layout and the planned v0.1 playbooks
+│   ├── 00-foundational-principles/
+│   │   └── README.md                            # The why behind the house rules: seven principles
+│   ├── 01-socratic-problem-coach/
+│   │   └── README.md                            # Think-First Socratic Problem Coach, with the copy-paste prompts
+│   └── interactive-reading-book-design.md       # Tactile book layout and parent-summary guardrail
 ├── skills/
-│   └── README.md               # Portable Agent Skills and the skill quality bar
+│   ├── README.md                                # Portable Agent Skills and how to install them
+│   ├── SKILL-STANDARD.md                        # Quality bar every skill must meet
+│   ├── dont-ask-the-bot-first-principles/
+│   │   ├── SKILL.md
+│   │   ├── references/examples.md
+│   │   └── evals/evals.md
+│   ├── think-first-socratic-problem-coach/
+│   │   ├── SKILL.md
+│   │   ├── references/examples.md
+│   │   └── evals/evals.md
+│   └── parent-story-vetter/
+│       ├── SKILL.md
+│       ├── references/examples.md
+│       └── evals/evals.md
 └── field-notes/
-    └── README.md               # How we log home pilot sessions
+    ├── README.md                                # How we log home pilot sessions
+    ├── 20261219 Field Note Template.md          # Blank template for a session log
+    └── 2026-12-21 Interactive Reading Book Pilot 1.md  # First reading pilot, anonymized
 ```
 
 - **`guardrails/`**: the core house rules and checks that every playbook builds on. Start here.

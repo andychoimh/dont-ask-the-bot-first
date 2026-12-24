@@ -1,0 +1,16 @@
+name: Hygiene
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  hygiene:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check dashes, private notes, and leaked tokens
+        run: node .github/workflows/hygiene-check.mjs
