@@ -28,6 +28,6 @@ Every playbook follows the same structure so parents always know where to look:
 | [`01-socratic-problem-coach`](01-socratic-problem-coach/README.md) | **Think-First Socratic Problem Coach** | The bot helps with a problem by asking questions instead of giving answers. The child thinks first, then gets nudged. |
 | `02-spot-the-ai-mistake` | **Spot-the-AI-Mistake Fact-Check Game** | The bot gives answers with hidden mistakes. Kids earn points for catching them and showing how they checked. |
 | `03-cyoa-discernment-gamebook` | **Choose-Your-Own-Adventure Discernment Gamebook** | A branching story, co-built with AI, where choices turn on when to trust, question, or ignore the bot. |
-| `04-daily-problem-planner` | **Daily-Problem Co-Planner** | Kids use AI to plan a real everyday problem (a project, a trip, a chore system) while keeping the decisions theirs. |
+| [`04-daily-problem-co-planner`](04-daily-problem-co-planner/README.md) | **Daily-Problem Co-Planner** | Kids use AI to plan a real everyday problem (a project, a trip, a chore system) while keeping the decisions theirs. |
 
 *Planned order: read 00 first, then pilot 01 and 02, then add 03 and 04.*

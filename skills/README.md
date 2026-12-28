@@ -7,6 +7,7 @@ Installable Agent Skills for Don't Ask the Bot First. Each skill lives in a fold
 | [`dont-ask-the-bot-first-principles`](dont-ask-the-bot-first-principles/SKILL.md) | Design, build, review, or audit kid-facing AI activities, prompts, storybook apps, games, product wrappers, and playbooks for ages 7 to 11. |
 | [`think-first-socratic-problem-coach`](think-first-socratic-problem-coach/SKILL.md) | Run a live, parent-facilitated coaching session where a child works a thinking challenge and the adult drives the AI. |
 | [`parent-story-vetter`](parent-story-vetter/SKILL.md) | Audit and vet an AI-drafted children's story, interactive chapter, or reading gamebook before a child reads it. |
+| [`daily-problem-co-planner`](daily-problem-co-planner/SKILL.md) | Co-plan a real everyday problem (packing, tidying, weekend projects, pocket-money budgets, balancing homework and play) with a child aged 7 or 11 without taking over. |
 
 ## Install
 
@@ -20,6 +21,7 @@ Installable Agent Skills for Don't Ask the Bot First. Each skill lives in a fold
 npx skills add ./skills/dont-ask-the-bot-first-principles
 npx skills add ./skills/think-first-socratic-problem-coach
 npx skills add ./skills/parent-story-vetter
+npx skills add ./skills/daily-problem-co-planner
 ```
 
 From a clone of this repo, run those commands at the repo root. After install, confirm the folder name still matches `name` in `SKILL.md`.

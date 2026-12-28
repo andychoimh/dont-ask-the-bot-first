@@ -68,6 +68,8 @@ Details and the age-7 vs. age-11 versions are in [`guardrails/core-house-rules.m
 │   │   └── README.md                            # The why behind the house rules: seven principles
 │   ├── 01-socratic-problem-coach/
 │   │   └── README.md                            # Think-First Socratic Problem Coach, with the copy-paste prompts
+│   ├── 04-daily-problem-co-planner/
+│   │   └── README.md                            # Daily-Problem Co-Planner, with copy-paste prompts and Show Your Work check
 │   └── interactive-reading-book-design.md       # Tactile book layout and parent-summary guardrail
 ├── skills/
 │   ├── README.md                                # Portable Agent Skills and how to install them
@@ -80,7 +82,11 @@ Details and the age-7 vs. age-11 versions are in [`guardrails/core-house-rules.m
 │   │   ├── SKILL.md
 │   │   ├── references/examples.md
 │   │   └── evals/evals.md
-│   └── parent-story-vetter/
+│   ├── parent-story-vetter/
+│   │   ├── SKILL.md
+│   │   ├── references/examples.md
+│   │   └── evals/evals.md
+│   └── daily-problem-co-planner/
 │       ├── SKILL.md
 │       ├── references/examples.md
 │       └── evals/evals.md
