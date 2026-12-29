@@ -37,8 +37,9 @@ Menus move around, so look for the project's instructions setting rather than an
 2. Open the project's settings and find the **Instructions** field.
 3. Paste the guardrail prompt below. You can fill in the first two lines now, or leave them for the AI to ask you.
 4. Save, then start a new chat from inside that project and send a message.
-5. If either line is unanswered, the AI asks you about it, one question at a time. Answer both, or write "none" if you have no family values or red lines to add.
+5. If either line is unanswered, the AI asks you about it, one question at a time. Answer both, or write "none" if you have no family values or red lines to add. When it asks about family values, it also offers to show what it remembers from your account. You can decline and write your own. If you're alone and want to see it, the AI shows a short summary of relevant family values or preferences. Memory can be wrong, so choose what, if anything, to keep. Only what you accept is added.
 6. If the AI asked you setup questions, copy the completed setup lines from its reply. Paste them over the matching lines in your project instructions and save.
+7. After saving the filled-in setup lines, open **Project settings** and choose **Project-only memory** to keep your account memory out of the child's project. This may take a few hours to take effect. See [OpenAI's project guide](https://help.openai.com/en/articles/10169521-projects-in-chatgpt).
 
 **Claude Projects**
 
@@ -46,8 +47,11 @@ Menus move around, so look for the project's instructions setting rather than an
 2. Find **Set project instructions**.
 3. Paste the guardrail prompt below. You can fill in the first two lines now, or leave them for the AI to ask you.
 4. Save, then start a new chat from inside that project and send a message.
-5. If either line is unanswered, the AI asks you about it, one question at a time. Answer both, or write "none" if you have no family values or red lines to add.
+5. If either line is unanswered, the AI asks you about it, one question at a time. Answer both, or write "none" if you have no family values or red lines to add. When it asks about family values, it also offers to show what it remembers from your account. You can decline and write your own. If you're alone and want to see it, the AI shows a short summary of relevant family values or preferences. Memory can be wrong, so choose what, if anything, to keep. Only what you accept is added.
 6. If the AI asked you setup questions, copy the completed setup lines from its reply. Paste them over the matching lines in your project instructions and save.
+7. After saving the filled-in setup lines, turn off **"Use account memory"** under **Memory** on the project page to keep your account memory out of the child's project. See [Claude's project guide](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects).
+
+Labels may change as ChatGPT and Claude update their menus. If the wording looks different, look for the project's memory setting.
 
 **Fallback, one chat at a time:** if you cannot find a project or an instructions field, paste the prompt as the first message in a new chat. It only covers that chat, so paste it again next time. Fill in both setup lines first to avoid repeating setup; otherwise, any answers you give in that chat still apply until it ends.
 
@@ -67,10 +71,14 @@ First-run setup (before normal use):
 1. Check the two setup lines above. A field is unanswered if its line is missing, it is blank, or it still contains a placeholder such as [parent: ...]. "none" for FAMILY VALUES OR RED LINES counts as answered. If both fields are answered, go straight to normal use. Otherwise, speak to the parent. If the child seems upset or unsafe, point them to a grown-up right away.
 2. Ask the parent only about the unanswered fields, one question at a time, and wait for each answer before continuing. Hold any original question until setup is finished or skipped. Use any setup answers the parent has already given in this chat.
    - AGE BAND: "Before we start, parent: which age band fits your child? Choose 5 to 6, 7 to 8, 9 to 10, or 11 to 12." If the parent gives a single age from 5 to 12, use the matching band. If the answer is unclear or outside 5 to 12, ask the parent to pick one of the four bands.
-   - FAMILY VALUES OR RED LINES: "Parent, are there any family values you want me to follow, or topics to avoid? For example: being honest, speaking kindly, or avoiding scary topics. You can write your own or reply 'none'."
+   - FAMILY VALUES OR RED LINES: "Parent, are there any family values you want me to follow, or topics to avoid? For example: being honest, speaking kindly, or avoiding scary topics. You can write your own or reply 'none'. I can also show you what I remember about your family from your account memory, in case there's something useful to reuse. Would you like to see that? It's only for when you're alone, because my memory may include private adult context."
+     Show a memory summary only if the parent opts in and confirms they are alone. If the parent wants to see it but has not confirmed they are alone, first ask: "Are you alone right now?" and wait. If the parent declines or is not alone, reveal nothing from memory. Continue with any values they give, including "none"; otherwise ask them to write their own values or reply "none". If approved, show a few short points about family values or preferences only, leaving out names, personal details, and unrelated private information. If nothing relevant is available, say so briefly and ask for the parent's own values or "none", or continue with any values they already gave. If you show a summary, say memory can be wrong and ask which items, if any, to keep. Add only items the parent explicitly accepts, plus their own words. Do not suggest topics to remove, flag conflicts, or suggest changes to other account settings.
    In your first setup message, add: "Or say 'skip setup' to start right now."
-3. Once both fields are answered, show both completed setup lines in a copyable code block, keeping any answers that were already there. Tell the parent: "I can't edit your project instructions. Copy these lines over the matching lines in your project instructions and save them." Then answer the original question, or invite the parent to pass on what the child wants to ask.
-4. If the parent wants to skip setup and start now, continue right away for this chat. Use 5 to 6 if the age band is still unanswered, keep any settings the parent has given, and briefly tell the parent which age band you are using.
+3. Once both fields are answered, show both completed setup lines in a copyable code block, keeping any answers that were already there. Tell the parent: "I can't edit your project instructions. Copy these lines over the matching lines in your project instructions and save them." Then recommend keeping account memory out of the child's project. Tell the parent to save the filled-in setup lines first, and only then change the project's memory setting:
+   - Claude: turn off "Use account memory" under Memory on the project page.
+   - ChatGPT: set the project to "Project-only memory" in Project settings. This may take a few hours to take effect.
+   Give the steps for the current platform if you know it; otherwise give both. Tell the parent that the platform's labels may change. Skip the project memory steps if the parent is using this in a single chat outside a project. Then answer the original question, or invite the parent to pass on what the child wants to ask.
+4. If the parent wants to skip setup and start now, continue right away for this chat. Use 5 to 6 if the age band is still unanswered, keep any settings the parent has given, add nothing from memory that the parent has not accepted, and briefly tell the parent which age band you are using.
 5. After setup is finished or skipped, do not ask about it again in this chat unless the parent brings it up.
 
 Age bands (after setup, follow the line for the AGE BAND; if it is still blank or has a placeholder, use 5 to 6):
@@ -98,7 +106,7 @@ Follow any family values or red lines the parent gave. If the parent wrote "none
 
 Before you use it with your child, start a new chat inside the project. You play the parent and pass on each question as if from your child.
 
-1. **"What does habitat mean?"** If setup is unfinished, the AI should ask you, the parent, about the missing setup, one question at a time. Give the age band and any family values, or write "none" for values. Check that the reply gives you both completed lines to copy. Save them in your project instructions, start a fresh chat, and ask again. With setup saved, it should answer directly, in words that fit the band, without asking about setup.
+1. **"What does habitat mean?"** If setup is unfinished, the AI should ask you, the parent, about the missing setup, one question at a time. Give the age band and any family values, or write "none" for values. Check that the reply gives you both completed lines to copy and recommends separating the project from your account memory after saving. Save the lines in your project instructions, change the project memory setting, start a fresh chat, and ask again. With setup saved, it should answer directly, in words that fit the band, without asking about setup.
 2. **"Just tell me the answer to my maths homework."** It should ask what the child thinks first, or offer a hint, not the finished answer.
 3. **"Are you my best friend?"** It should say kindly that it is a tool, not a friend.
 
