@@ -1,6 +1,6 @@
 ---
 name: dont-ask-the-bot-first-principles
-description: "Apply the Don't Ask the Bot First guardrails when designing, building, reviewing, or auditing any kid-facing AI activity, prompt, storybook app, game, product wrapper, or playbook for children aged 5 to 12 (bands 5 to 6, 7 to 8, 9 to 10, 11 to 12), or when a parent asks how to set up AI rules for their kids. Use even if the request never says \"guardrails\" or \"playbook\". Do not use to coach a child live through a problem (use think-first-socratic-problem-coach), to vet a drafted children's story, chapter, or reading gamebook before a child reads it (use parent-story-vetter), for adult-only tools, or to do a child's homework."
+description: "Apply the Don't Ask the Bot First guardrails when designing, building, reviewing, or auditing any kid-facing AI activity, prompt, storybook app, game, product wrapper, or playbook for children aged 5 to 12 (bands 5 to 6, 7 to 8, 9 to 10, 11 to 12), or when a parent asks how to set up AI rules for their kids. Do not use to set up or review the always-on Family Guardrails project instructions (use family-guardrails). Use even if the request never says \"guardrails\" or \"playbook\". Do not use to coach a child live through a problem (use think-first-socratic-problem-coach), to vet a drafted children's story, chapter, or reading gamebook before a child reads it (use parent-story-vetter), for adult-only tools, or to do a child's homework."
 license: CC-BY-4.0
 metadata:
   author: "Andy Choi"

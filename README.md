@@ -11,7 +11,7 @@ This repo holds four things:
 - **Portable Agent Skills** for Claude, Cursor, or any bot building, coaching, or vetting kid-facing activities. Start at [`skills/README.md`](skills/README.md).
 - **Honest field notes** on what actually worked and what flopped at home. Including the times the kids outsmarted the guardrail.
 
-Most AI-for-parents advice is either a scary warning or a list of cute prompts. This is neither. It's a set of small, tested routines that help kids use AI to think harder, not less.
+Most AI-for-parents advice is either a scary warning or a list of cute prompts. This is neither. It's a set of small routines that help kids use AI to think harder, not less. Some have been tried at home with my own kids, aged 7 and 11, and the rest are still drafts waiting for that test.
 
 > Status: **v0.1 in progress.** Everything here is a draft until it survives a real evening with real kids.
 
@@ -22,10 +22,11 @@ Most AI-for-parents advice is either a scary warning or a list of cute prompts. 
 You do not need to install anything or know how to code.
 
 1. Read the [core house rules](guardrails/core-house-rules.md) once. They take two minutes.
-2. Open [Playbook 01: Think-First Socratic Problem Coach](playbooks/01-socratic-problem-coach/README.md) and scroll to **Guardrailed System Prompts**.
-3. Copy the prompt, fill in your child's age band at the top, and paste it as the first message in a new ChatGPT or Claude chat.
-4. Your child tries the challenge on paper first. Then send the challenge and your child's attempt as the next message.
-5. You hold the keyboard and sit beside your child the whole time.
+2. To make everyday chats follow those rules, set up the [Family Guardrails playbook](playbooks/family-guardrails/README.md) in a dedicated ChatGPT or Claude project.
+3. Open [Playbook 01: Think-First Socratic Problem Coach](playbooks/01-socratic-problem-coach/README.md) and scroll to **Guardrailed System Prompts**.
+4. Copy the prompt, fill in your child's age band at the top, and paste it as the first message in a new ChatGPT or Claude chat.
+5. Your child tries the challenge on paper first. Then send the challenge and your child's attempt as the next message.
+6. You hold the keyboard and sit beside your child the whole time.
 
 One heads-up: the `skills/` folder is for AI-agent power users who set up Claude, Cursor, or another bot. As a parent, paste the playbook prompts, not a `SKILL.md` file. Those files point to companion files that a normal chat window cannot open.
 
@@ -70,6 +71,8 @@ Details and the wording for each age band are in [`guardrails/core-house-rules.m
 │   │   └── README.md                            # The why behind the house rules: seven first principles
 │   ├── 01-socratic-problem-coach/
 │   │   └── README.md                            # Think-First Socratic Problem Coach, with the copy-paste prompts
+│   ├── family-guardrails/
+│   │   └── README.md                            # Always-on guardrails for a dedicated ChatGPT or Claude project
 │   └── interactive-reading-book-design.md       # Tactile book layout and parent-summary guardrail
 ├── skills/
 │   ├── README.md                                # Portable Agent Skills and how to install them
@@ -82,7 +85,11 @@ Details and the wording for each age band are in [`guardrails/core-house-rules.m
 │   │   ├── SKILL.md
 │   │   ├── references/examples.md
 │   │   └── evals/evals.md
-│   └── parent-story-vetter/
+│   ├── parent-story-vetter/
+│   │   ├── SKILL.md
+│   │   ├── references/examples.md
+│   │   └── evals/evals.md
+│   └── family-guardrails/
 │       ├── SKILL.md
 │       ├── references/examples.md
 │       └── evals/evals.md
