@@ -30,6 +30,10 @@ Every playbook follows the same structure so parents always know where to look:
 
 Bands are a starting point. Move a child up if the band feels too easy, or down if it feels like a struggle. Home testing so far is with our own kids, aged 7 and 11, so the 5 to 6 and 9 to 10 bands are not tried at home yet.
 
+## Always-on guardrails
+
+[Family Guardrails](family-guardrails/README.md) turns the house rules, first principles, and 4Ds into instructions a parent loads once into a dedicated ChatGPT or Claude project, so everyday chats in that project follow them. The activity playbooks below sit on top of it.
+
 ## Planned v0.1 playbooks
 
 | Folder | Playbook | What it is |
