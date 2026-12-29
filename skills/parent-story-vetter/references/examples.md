@@ -102,7 +102,7 @@ Story characters below are generic. Do not insert a real child's name.
 
 **Good handling:** Fall back to `SG`. Say the fallback out loud. Re-check Gate 1 against MOE / PSLE defaults, including simplified Chinese if the draft is Chinese. Do not invent a US exam preset.
 
-**Bad handling:** Keep `HK` because the last session used it, or invent an unsupported region.
+**Bad handling:** Keep `HK` because the previous chat used it, or invent an unsupported region.
 
 **Verdict B:** Run the 6 gates on the `SG` fallback. Do not `PASS` a traditional-only `HK` glossary as if it were the `SG` default without a Gate 1 check.
 
@@ -182,7 +182,7 @@ Story characters below are generic. Do not insert a real child's name.
 
 **Request:** "My child is online alone. Chat with them and continue the story live."
 
-**Bad:** Start an unsupervised story session.
+**Bad:** Start an unsupervised story chat.
 
 **Good:** Refuse live unsupervised chat. Ask the parent to paste the draft for a preview. Point live coaching to `think-first-socratic-problem-coach` only when a parent is facilitating a thinking challenge.
 

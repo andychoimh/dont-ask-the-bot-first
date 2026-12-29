@@ -26,18 +26,18 @@ You do not need to install anything or know how to code.
 3. Open [Playbook 01: Think-First Socratic Problem Coach](playbooks/01-socratic-problem-coach/README.md) and scroll to **Guardrailed System Prompts**.
 4. Copy the prompt, fill in your child's age band at the top, and paste it as the first message in a new ChatGPT or Claude chat.
 5. Your child tries the challenge on paper first. Then send the challenge and your child's attempt as the next message.
-6. You hold the keyboard and sit beside your child the whole time.
+6. You send your child's questions to the AI and read the replies together. Your child decides what to ask next and questions the answers.
 
 One heads-up: the `skills/` folder is for AI-agent power users who set up Claude, Cursor, or another bot. As a parent, paste the playbook prompts, not a `SKILL.md` file. Those files point to companion files that a normal chat window cannot open.
 
 ## Parent-as-facilitator
 
-Every playbook assumes **a parent runs the AI on their own account, sitting next to their child.**
+Every playbook follows one operating rule. **The parent owns the account and operates the AI: the parent types or speaks to the AI and reads the responses. The child does the thinking, decides what to ask, and questions the answers out loud.** The AI can reply in words that suit the child, and the parent relays those replies.
 
-- OpenAI says ChatGPT is not meant for children under 13, and that for under-13s in education an adult should conduct the interaction.
-- Claude requires users to be 18 or older.
+- [OpenAI's age guidance](https://help.openai.com/en/articles/8313401-chatgpt-usage-policies): ChatGPT is not meant for children under 13, and for under-13s in education an adult should conduct the interaction.
+- [Claude's age guidance](https://support.claude.com/en/articles/15171100-age-assurance-on-claude): Claude requires users to be 18 or older.
 
-So the kid drives the thinking. The parent drives the keyboard (or at least holds the login). That's a feature, not a bug: the best guardrail in the house is a curious grown-up in the room.
+This split lets the child lead the conversation. The best guardrail in the house is a curious grown-up in the room.
 
 ## The kid-friendly 4Ds
 

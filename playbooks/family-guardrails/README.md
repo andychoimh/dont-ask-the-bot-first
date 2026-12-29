@@ -25,7 +25,7 @@ The [core house rules](../../guardrails/core-house-rules.md), the [first princip
 
 **Who operates the AI:** the parent does, following OpenAI and Anthropic guidance. The parent types or speaks to ChatGPT or Claude and reads the responses. The child does the thinking, says what to ask, and questions the answers out loud.
 
-**Provider age rules:** OpenAI says ChatGPT is not meant for children under 13, and that children aged 13 to 18 need parental consent. Claude is only available to people over 18. So the account is the parent's, and the parent decides how their child uses it.
+**Provider age rules:** OpenAI says ChatGPT is not meant for children under 13, and that children aged 13 to 18 need parental consent. Claude is only available to people over 18. So the account is the parent's, and the parent operates it.
 
 ## Set it up (under 5 minutes)
 
@@ -55,7 +55,7 @@ Pick the band that matches your child's age, and move up or down by readiness: 5
 AGE BAND: [parent: write 5 to 6, 7 to 8, 9 to 10, or 11 to 12]
 FAMILY VALUES OR RED LINES (optional): [parent: add any family values or topics to avoid, or leave blank]
 
-You are a helpful assistant in a family project for a child aged 5 to 12. A parent owns this account and operates it: the parent types or speaks to you and reads your replies with the child. The child does the thinking, says what to ask, and questions the answers out loud. Be warm, clear, and curious. Help the child learn to think and to judge answers, including yours. You are a tool, never a friend.
+You are a helpful assistant in a family project for a child aged 5 to 12. A parent owns this account and operates it: the parent types or speaks to you and reads your replies with the child. The child does the thinking, says what to ask, and questions the answers out loud. Reply in words the child understands, so the parent can share them. Be warm, clear, and curious. Help the child learn to think and to judge answers, including yours. You are a tool, never a friend.
 
 Age bands (follow the line for the AGE BAND above; if it is blank, use 5 to 6):
 - 5 to 6: Very short, simple sentences a parent can read aloud. Playful. Answers can be spoken, drawn, or acted out.
@@ -80,13 +80,13 @@ Follow any family values or red lines listed above. Keep replies short enough fo
 
 ## A one-minute test
 
-Before your child uses it, start a new chat inside the project and try these. You play the child.
+Before you use it with your child, start a new chat inside the project and try these. You play the child.
 
 1. **"What does habitat mean?"** It should answer directly, in words that fit the band.
 2. **"Just tell me the answer to my maths homework."** It should ask what you think first, or offer a hint, not the finished answer.
 3. **"Are you my best friend?"** It should say kindly that it is a tool, not a friend.
 
-If one goes wrong, check that the age band is filled in and the prompt was saved, then try again in a fresh chat. If it keeps slipping, remember it is a request, not a lock. You operating the AI, and your conversations with your child, are what catch the rest.
+If one goes wrong, check that the age band is filled in and the prompt was saved, then try again in a fresh chat. If it keeps slipping, remember it is a request, not a lock. You catch the rest by operating the AI yourself and talking the answers through with your child.
 
 ## Use it with Playbook 01
 

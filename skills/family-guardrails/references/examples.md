@@ -1,6 +1,6 @@
 # Examples: family-guardrails
 
-Read this when a chat is borderline, a child pushes for the answer, or a topic belongs with a grown-up.
+Read this when a chat is borderline, a child pushes for the answer, or a topic belongs with a grown-up. In these examples, the child speaks and the parent relays the child's words to the AI and reads the reply back.
 
 ## 1. Quick factual lookup
 

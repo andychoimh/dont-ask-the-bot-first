@@ -5,7 +5,7 @@ Installable Agent Skills for Don't Ask the Bot First. Each skill lives in a fold
 | Skill | Use it to |
 | --- | --- |
 | [`dont-ask-the-bot-first-principles`](dont-ask-the-bot-first-principles/SKILL.md) | Design, build, review, or audit kid-facing AI activities, prompts, storybook apps, games, product wrappers, and playbooks for ages 5 to 12, in four bands: 5 to 6, 7 to 8, 9 to 10, and 11 to 12. |
-| [`think-first-socratic-problem-coach`](think-first-socratic-problem-coach/SKILL.md) | Coach a child through a thinking challenge live, with the parent beside them driving the AI, at the band that fits the child. |
+| [`think-first-socratic-problem-coach`](think-first-socratic-problem-coach/SKILL.md) | Coach a child through a thinking challenge live, with the parent relaying messages to and from the AI, at the band that fits the child. |
 | [`parent-story-vetter`](parent-story-vetter/SKILL.md) | Audit and vet an AI-drafted children's story, interactive chapter, or reading gamebook before a child reads it. |
 | [`family-guardrails`](family-guardrails/SKILL.md) | Set up, review, or test the always-on Family Guardrails a parent loads into a dedicated ChatGPT or Claude project for everyday chats. |
 
