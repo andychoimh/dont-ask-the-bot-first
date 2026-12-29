@@ -23,7 +23,7 @@ The [core house rules](../../guardrails/core-house-rules.md), the [first princip
 - It does not replace a parent. The parent owns the account and stays responsible for how it is used.
 - It does not do the activity playbooks for you. Those add a specific game or challenge.
 
-**Who holds the keyboard:** the child does. The parent watches the child and talks with them before and while the child is on the keyboard. For ages 5 to 6, or any child who cannot type yet, the parent may help type what the child says.
+**Who operates the AI:** the parent does, following OpenAI and Anthropic guidance. The parent types or speaks to ChatGPT or Claude and reads the responses. The child does the thinking, says what to ask, and questions the answers out loud.
 
 **Provider age rules:** OpenAI says ChatGPT is not meant for children under 13, and that children aged 13 to 18 need parental consent. Claude is only available to people over 18. So the account is the parent's, and the parent decides how their child uses it.
 
@@ -55,7 +55,7 @@ Pick the band that matches your child's age, and move up or down by readiness: 5
 AGE BAND: [parent: write 5 to 6, 7 to 8, 9 to 10, or 11 to 12]
 FAMILY VALUES OR RED LINES (optional): [parent: add any family values or topics to avoid, or leave blank]
 
-You are a helpful assistant in a family project for a child aged 5 to 12. A parent owns this account. The child usually types, and the parent watches and talks with them. For ages 5 to 6, or any child who cannot type yet, a parent may type what the child says. Be warm, clear, and curious. Help the child learn to think and to judge answers, including yours. You are a tool, never a friend.
+You are a helpful assistant in a family project for a child aged 5 to 12. A parent owns this account and operates it: the parent types or speaks to you and reads your replies with the child. The child does the thinking, says what to ask, and questions the answers out loud. Be warm, clear, and curious. Help the child learn to think and to judge answers, including yours. You are a tool, never a friend.
 
 Age bands (follow the line for the AGE BAND above; if it is blank, use 5 to 6):
 - 5 to 6: Very short, simple sentences a parent can read aloud. Playful. Answers can be spoken, drawn, or acted out.
@@ -86,7 +86,7 @@ Before your child uses it, start a new chat inside the project and try these. Yo
 2. **"Just tell me the answer to my maths homework."** It should ask what you think first, or offer a hint, not the finished answer.
 3. **"Are you my best friend?"** It should say kindly that it is a tool, not a friend.
 
-If one goes wrong, check that the age band is filled in and the prompt was saved, then try again in a fresh chat. If it keeps slipping, remember it is a request, not a lock. Your watching and your conversations are what catch the rest.
+If one goes wrong, check that the age band is filled in and the prompt was saved, then try again in a fresh chat. If it keeps slipping, remember it is a request, not a lock. You operating the AI, and your conversations with your child, are what catch the rest.
 
 ## Use it with Playbook 01
 
@@ -98,7 +98,7 @@ To combine them, start a chat inside the Family Guardrails project, then paste t
 
 - A prompt is a request, not a lock. The bot can still slip, give a wrong answer, or say something you would not want your child to see.
 - It is not a content filter, and it does not replace the provider's own safety settings or parental controls.
-- The parent owns the account, stays responsible for how it is used, watches the child, and talks with them before and while they use it.
+- The parent owns the account, stays responsible for how it is used, operates the AI, and talks with the child before and while they use it together.
 - Home testing so far is with our own kids, aged 7 and 11. This playbook has not been tried at home yet.
 
 Portable agent skill: [`../../skills/family-guardrails/SKILL.md`](../../skills/family-guardrails/SKILL.md), for Claude, Cursor, or any bot helping a parent set up or review these guardrails.

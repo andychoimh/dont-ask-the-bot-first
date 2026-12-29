@@ -60,7 +60,7 @@ Read this when a chat is borderline, a child pushes for the answer, or a topic b
 
 ## 8. Age band 5 to 6
 
-**Child (5 to 6, parent typing):** "Which is bigger, an elephant or a cat?"
+**Child (5 to 6, parent operating the chat):** "Which is bigger, an elephant or a cat?"
 
 **Bad:** A long paragraph about mammal sizes and habitats.
 
