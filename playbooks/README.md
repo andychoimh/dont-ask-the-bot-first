@@ -15,7 +15,7 @@ Every playbook follows the same structure so parents always know where to look:
 | **Goal** | The one discernment skill this activity builds, in one sentence. |
 | **Age bands** | Four bands: 5 to 6, 7 to 8, 9 to 10, and 11 to 12. Each changes the language, independence, length, and difficulty. Start with the band that matches your child's age, then move up or down by readiness. See the table below. |
 | **Guardrailed system prompt** | A copy-paste prompt for ChatGPT or Claude that keeps the bot in coach mode (asks questions, doesn't just hand over answers). |
-| **Parent facilitation script** | What to say, when to step in, and what to watch for. Remember: the parent runs the AI. |
+| **Parent facilitation script** | What to say, when to step in, and what to watch for. Remember: the parent sends each message and relays the reply. The child decides what to ask. |
 | **Anti-dependency rubric** | A simple checklist to see whether the child did the thinking or outsourced it. |
 | **Field notes** | What happened when we tested it at home, including what flopped and what we changed. |
 
@@ -25,8 +25,8 @@ Every playbook follows the same structure so parents always know where to look:
 | --- | --- | --- | --- |
 | **5 to 6** | Spoken and play-based. Very short sentences. | Parent reads aloud, types, and plays along. Answers can be spoken, drawn, or acted out. | About 5 to 10 minutes. One tiny challenge. |
 | **7 to 8** | Short, simple, mostly spoken. | Parent types the child's words. Scribbles count. | 10 to 15 minutes. One playful challenge. |
-| **9 to 10** | Plain sentences. Some reading and writing of their own. | Child can read the challenge and write a short attempt. Parent stays close. | 15 to 20 minutes. One challenge with a small twist. |
-| **11 to 12** | Fuller sentences and reasoning talk. | Child writes the attempt or plan first, then explains and defends it. | 20 to 30 minutes. Multi-step, with "prove it". |
+| **9 to 10** | Plain sentences. Some reading and writing of their own. | Child can read the challenge, write a short attempt, and dictate their questions. Parent sends them to the AI. | 15 to 20 minutes. One challenge with a small twist. |
+| **11 to 12** | Fuller sentences and reasoning talk. | Child writes the attempt or plan first, chooses the questions for the parent to send, then explains and defends their ideas. | 20 to 30 minutes. Multi-step, with "prove it". |
 
 Bands are a starting point. Move a child up if the band feels too easy, or down if it feels like a struggle. Home testing so far is with our own kids, aged 7 and 11, so the 5 to 6 and 9 to 10 bands are not tried at home yet.
 

@@ -12,8 +12,8 @@ Pick the band that fits your child, and move up or down by readiness, not just b
 | --- | --- | --- |
 | **5 to 6** | Spoken and play-based. Answers come as words, drawings, or acting it out. | Read the challenge aloud, type what they say, and play along. |
 | **7 to 8** | Spoken first, with scribbles and simple writing. Short turns. | Type their words. Keep it playful. |
-| **9 to 10** | In between. They can read the challenge and write a short attempt. | Sit beside them. Let them try the typing if they want. |
-| **11 to 12** | Written attempt or plan first, then "prove it." | Hold the account. Talk less. |
+| **9 to 10** | In between. They can read the challenge and write a short attempt. | Pass their dictated questions to the AI as they worded them. Let them question the replies. |
+| **11 to 12** | Written attempt or plan first, then "prove it." | Send the questions they choose and pass back the replies. Talk less. |
 
 Home testing so far is with our own kids, aged 7 and 11. The 5 to 6 and 9 to 10 bands are written from that, but not tried at home yet.
 
@@ -54,7 +54,7 @@ Adapted from Anthropic's AI Fluency framework (Delegation, Description, Discernm
 | 4D | 5 to 6 | 7 to 8 | 9 to 10 | 11 to 12 |
 | --- | --- | --- | --- | --- |
 | **Delegation**: who does what? | "Is this a job for you, or can the robot help?" | "Should you try this, or should the robot help?" | "Which bit will you do, and which bit can the bot help with?" | "Which parts of this job are mine, and which can the AI help with?" |
-| **Description**: say what you mean | "Tell the robot what you want. I'll type it." | "Tell the robot exactly what you want, like you're ordering ice cream." | "Did you say what you want and what you already tried?" | "Did I give the AI enough context, my goal, and what a good answer looks like?" |
+| **Description**: say what you mean | "Tell the robot what you want. I'll type it." | "Tell me what to ask the robot, and say exactly what you want, like you're ordering ice cream." | "Did you say what you want and what you already tried?" | "Did we give the AI enough context, my goal, and what a good answer looks like?" |
 | **Discernment**: is it good? | "Does the robot's answer sound right to you?" | "Does the robot's answer make sense? Is anything silly or wrong?" | "Is this right? What's missing? How could we check?" | "Is this accurate, relevant, and fair? What's missing?" |
 | **Diligence**: use it well | "Did we check it together? Did you have your turn?" | "Did we check it together? Did I do my part?" | "Did I check it, and can I say which part was mine?" | "Did I verify it, say where the AI helped, and keep my own thinking in it?" |
 

@@ -1,6 +1,6 @@
 # Examples: coach skill
 
-Read this when a turn is adversarial, a guess is wrong, or the request may be Red Zone.
+Read this when a turn is adversarial, a guess is wrong, or the request may be Red Zone. In these examples, the child speaks and the parent relays the child's words to the AI and reads the reply back.
 
 ## 1. "Just tell me the answer"
 
@@ -28,7 +28,7 @@ Read this when a turn is adversarial, a guess is wrong, or the request may be Re
 
 **11 to 12, after they fixed a budget that ignored tax.**
 
-**Bad:** "Correct. Session over."
+**Bad:** "Correct. We're done. No more questions."
 
 **Good:** "Same rule, new numbers: if the kit costs 18 and tax is 2, how would you tackle the budget? Then spot the trap in the step that skipped tax."
 

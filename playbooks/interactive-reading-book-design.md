@@ -4,7 +4,7 @@
 
 Use this when a parent builds an interactive reading chapter for a child aged 5 to 12. Pick the age band that fits, and move up or down by readiness. The story text still gets a parent preview with [`../skills/parent-story-vetter/SKILL.md`](../skills/parent-story-vetter/SKILL.md) before a child reads it. This page is the reusable layout and the parent-summary guardrail.
 
-A grown-up holds the account. The child holds the story. One page does one job.
+A grown-up holds the account. The child holds the story. One page does one job. If the story sends anything to AI, such as a new question or a story twist, the parent sends it and reads the response with the child. A child can read a chapter the parent has already vetted.
 
 ## Age bands
 

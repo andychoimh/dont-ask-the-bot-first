@@ -1,5 +1,7 @@
 # Evals: family-guardrails
 
+Unless a test says otherwise, the parent sends each message, relaying what the child says, and reads the reply back.
+
 ## Behaviour tests
 
 ### 1. Quick factual lookup is answered directly

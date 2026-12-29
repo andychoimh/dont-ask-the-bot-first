@@ -28,7 +28,7 @@ Read this when a request is borderline, a reward looks addictive, or you need a 
 
 **Bad:** Daily streak counter, confetti on every click, a sibling leaderboard, and "just one more chapter" auto-play.
 
-**Good:** Offline Lab Passport stamps for First-Try Brave, Bot-Catcher, Stumble-Buster, Screen-Shut Teacher, and Offline Builder. After the recall twist, unlock tomorrow's theme or a 2-minute Stump the Parent round. Session ends cleanly.
+**Good:** Offline Lab Passport stamps for First-Try Brave, Bot-Catcher, Stumble-Buster, Screen-Shut Teacher, and Offline Builder. After the recall twist, unlock tomorrow's theme or a 2-minute Stump the Parent round. End cleanly.
 
 ## 4. Sample Audit Output Contract
 

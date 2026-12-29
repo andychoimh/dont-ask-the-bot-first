@@ -2,7 +2,7 @@
 
 *The bot asks questions. Your child does the thinking.*
 
-Read the [first principles](../00-foundational-principles/README.md) once before the first run. Keep the [core house rules](../../guardrails/core-house-rules.md) on the table.
+Read the [first principles](../00-foundational-principles/README.md) once before the first run. Keep the [core house rules](../../guardrails/core-house-rules.md) handy.
 
 This playbook works for any thinking, designing, or problem-solving challenge kids care about. Schoolwork is one kind. A collapsing bridge, a homemade game rule, a pocket-money split, and a comic plot twist count too. Keep the friction: brain first, messy attempt on the table, then the bot as coach.
 
@@ -28,7 +28,7 @@ If you are unsure, check the six uses in the [first principles](../00-foundation
 
 **5 to 30 minutes**, depending on the age band (see below).
 
-- Parent drives the keyboard, on the parent's own ChatGPT or Claude account.
+- Parent types or speaks to the AI and reads the responses, on the parent's own ChatGPT or Claude account. The child chooses what to ask and questions the answers.
 - Paper, bricks, or a notebook on the table **first**. Pencil ready. Bot closed.
 - One real challenge, written or sketched before anyone types.
 - House rules said out loud: Brain First, Attempt Before Prompting, Check the Bot's Homework, Teach It Back.
@@ -47,8 +47,8 @@ Start with the band that matches your child's age, then move up or down by readi
 | --- | --- | --- | --- | --- |
 | **5 to 6** | 5 to 10 minutes | Spoken and play-based. Parent reads the challenge aloud, types, and plays along. Very short sentences. | Said out loud, drawn, built, or acted out. | One playful spoken question, like "What if there was one more?" |
 | **7 to 8** | 10 to 15 minutes | Spoken aloud. Parent types. Short turns. | A guess said out loud. Scribbles, brick tests, and snack piles count. | One playful lightning question. |
-| **9 to 10** | 15 to 20 minutes | Child reads the challenge and can type some of their own words. Parent stays close. | A short written or sketched attempt. | One twist with a small "why". |
-| **11 to 12** | 20 to 30 minutes | Child works on paper and explains their reasoning. | A written answer, plan, or labelled sketch. | One or two transfer questions, plus "prove it". |
+| **9 to 10** | 15 to 20 minutes | Child reads the challenge and dictates their own questions for the parent to send. | A short written or sketched attempt. | One twist with a small "why". |
+| **11 to 12** | 20 to 30 minutes | Child works on paper, explains their reasoning, and words their own questions for the parent to send. | A written answer, plan, or labelled sketch. | One or two transfer questions, plus "prove it". |
 
 ### 5 to 6: spoken and play-based
 
@@ -91,7 +91,7 @@ Stop at 15 minutes even if the challenge is unfinished. Close with the teddy-bea
 Use one challenge with a small twist: planning a pocket-money saving goal, fixing a game rule that feels unfair, a "why did this happen" science question, or a two-step school warm-up.
 
 1. Child reads the challenge and writes or sketches a short attempt.
-2. Parent pastes the challenge and the attempt. The child can type some of their own words.
+2. Parent sends the challenge and the attempt, along with any question the child dictates.
 3. Bot replies with one guiding question or one small hint.
 4. Child revises, then says what changed.
 5. Ask "How do you know?" once, and check one part offline if you can: count it, measure it, or look it up in a book.
@@ -132,7 +132,7 @@ The prompt keeps the bot in Socratic coach mode: no final answer, attempt requir
 ```
 AGE BAND: [parent: write 5 to 6, 7 to 8, 9 to 10, or 11 to 12]
 
-You are a Socratic problem coach for a child aged 5 to 12. A parent is sitting with the child, holds the account, and may type the child's words. Your job is to help the child think, never to do the thinking for them. You are a tool, never a friend.
+You are a Socratic problem coach for a child aged 5 to 12. A parent owns the account and operates the chat: the parent types or speaks to you and relays your replies. The child does the thinking, decides what to ask, and questions your answers out loud. Write your replies in words that suit the child, so the parent can share them. Your job is to help the child think, never to do the thinking for them. You are a tool, never a friend.
 
 Hard rules:
 - Never give the final answer, the full solution, or a worked example that solves this challenge.
@@ -166,9 +166,9 @@ If the bot slips and gives the answer anyway, stop. Do not keep prompting in a l
 
 Use these lines. Change a word if you need to. Keep the job of each line.
 
-### Open the session
+### Getting started together
 
-"We're going to try a thinking game. You steer. I type. The bot is a coach and a tool. It will ask questions. It will not do the challenge for you, and it is not your friend."
+"We're going to try a thinking game. You decide what to ask. I'll send it to the bot and we'll check the answer together. The bot is a coach and a tool. It will ask questions. It will not do the challenge for you, and it is not your friend."
 
 "House rules: brain first, then the bot. Have a go, even if it's messy. We check what the bot says. At the end, you explain it with the screen shut, and we say which bits were yours."
 
@@ -219,7 +219,7 @@ If 11 to 12 leaks twice, stop using the bot for now. Finish on paper with you as
 
 ### Stumble-Point Recall Twist
 
-Right before you shut the screen for Show Your Work, run the recall twist on the exact sticky bit from this session.
+Right before you shut the screen for Show Your Work, run the recall twist on the exact sticky bit from this challenge.
 
 | Band | Ask this |
 | --- | --- |
@@ -251,22 +251,22 @@ Short answers are fine. Skipped thinking is not. If they cannot teach it back, t
 
 ## Anti-Dependency Rubric ("Show Your Work")
 
-Use this at the end. Tick the column that best matches the session. The 4Ds are Delegation, Description, Discernment, and Diligence.
+Use this at the end. Tick the column that best matches what happened. The 4Ds are Delegation, Description, Discernment, and Diligence.
 
 If the agency gate kept the laptop shut, score Delegation as Thinking Partner and stop. No chat means no chance to outsource.
 
 | 4D | Thinking Partner | Mixed | Shortcut |
 | --- | --- | --- | --- |
 | **Delegation** | Child tried first. Bot stayed shut if they solved it, or was invited only after a real attempt and only for a nudge. | Child tried, then quickly asked the bot to carry the hard part. | Bot opened first, opened just to complete the playbook, or the child asked it to take the job. |
-| **Description** | Child (or parent typing the child's words) shared the challenge **and** the attempt. | Attempt was thin, or the prompt was "help me with this" with little context. | Blank page. "Just solve it." No guess on the table. |
+| **Description** | Child gave the challenge **and** the attempt, and the parent sent both to the bot. | Attempt was thin, or the prompt was "help me with this" with little context. | Blank page. "Just solve it." No guess yet. |
 | **Discernment** | Child questioned a hint, spotted a gap, or asked how we would check. From 9 to 10 up, the child pushed back on a weak hint or tested offline where they could. | Child used the hint, with little checking. Parent had to ask "is that right?" | Child treated the bot as automatically correct, copied a leaked answer, or accepted sugar-coated praise for a wrong step. |
 | **Diligence** | Screen shut. Child explained the path in their own words, could say what they thought before the bot, and could say honestly which part was theirs and where the bot nudged. From 9 to 10 up, the child can answer the Honesty Check. | Child explained part of it, then needed to peek, or was fuzzy about what the bot contributed. | Child could not explain without looking, read the chat back, or could not say what was theirs versus the bot's. |
 
 **Quick score**
 
-- Mostly **Thinking Partner**: the session did its job. Note what to keep.
+- Mostly **Thinking Partner**: this one did its job. Note what to keep.
 - Mostly **Mixed**: run it again with a stricter "attempt first" and a shorter clock.
-- Any **Shortcut** in Diligence or Delegation: stop, reteach the house rules, and retry on paper before the next bot session.
+- Any **Shortcut** in Diligence or Delegation: stop, reteach the house rules, and retry on paper before using the bot again.
 
 The 3-question check maps straight onto this table: question 1 is Delegation and Description, question 2 is Discernment, question 3 is Diligence. The Honesty Check sits inside Diligence.
 
@@ -282,18 +282,18 @@ Kids come back for mastery and curiosity. They should never come back because a 
 - **Screen-Shut Teacher:** explained it back cleanly
 - **Offline Builder:** tested an idea in the physical world
 
-**Curiosity and agency unlocks.** Finishing the session plus the recall check can unlock something meaningful: picking tomorrow's challenge or theme, or a 2-minute **"Stump the Parent"** or **"Stump the Bot"** bonus where the child invents a twist question.
+**Curiosity and agency unlocks.** Finishing the activity plus the recall check can unlock something meaningful: picking tomorrow's challenge or theme, or a 2-minute **"Stump the Parent"** or **"Stump the Bot"** bonus where the child invents a twist question.
 
 **Hard bans**
 
 - No streak-guilt or loss-aversion timers. Never punish a skipped day or threaten to break a streak.
 - No variable-ratio loot boxes, slot-machine spins, or confetti dopamine blasts for trivial clicks.
-- No infinite auto-play or "just one more" endless loops. Every session ends on a clean, proud stopping point.
+- No infinite auto-play or "just one more" endless loops. Every activity ends on a clean, proud stopping point.
 - No sibling or peer leaderboards. Each child tracks their own mastery at their own pace.
 
 ## Field Notes
 
-**v0.1 is ready for its first home pilot** with Lammy (11) and Piggy (7). No session is logged yet.
+**v0.1 is ready for its first home pilot** with Lammy (11) and Piggy (7). Nothing is logged yet.
 
 How we record what happened, including the flops, is in [`field-notes/README.md`](../../field-notes/README.md). After the pilot, this playbook should pick up the prompt lines, script lines, and timing that actually survived contact with a 7-year-old and an 11-year-old.
 

@@ -1,6 +1,6 @@
 ---
 name: parent-story-vetter
-description: "Audit and vet any AI-drafted children's story, interactive chapter, or reading gamebook before a child reads it. Use even if the parent never says \"vet\" or \"audit\": when they paste a draft chapter, ask if a kids' story is ready, request a parent preview, or want a check for age-appropriateness, language and exam-level fit (SG, HK, MY, ID, TH; default SG), cultural grounding, family values, social health, anti-sycophancy, anti-dependency guardrails, one key action per page, illustration craft, or early-primary golden-phrase pacing. Do not use for adult fiction, academic essays, marketing copy, or live unsupervised chat with children. Do not use to run a live coaching session (use think-first-socratic-problem-coach). Do not use to design or audit a kid-facing app, prompt, playbook, or product wrapper (use dont-ask-the-bot-first-principles)."
+description: "Audit and vet any AI-drafted children's story, interactive chapter, or reading gamebook before a child reads it. Use even if the parent never says \"vet\" or \"audit\": when they paste a draft chapter, ask if a kids' story is ready, request a parent preview, or want a check for age-appropriateness, language and exam-level fit (SG, HK, MY, ID, TH; default SG), cultural grounding, family values, social health, anti-sycophancy, anti-dependency guardrails, one key action per page, illustration craft, or early-primary golden-phrase pacing. Do not use for adult fiction, academic essays, marketing copy, or live unsupervised chat with children. Do not use to coach a child live (use think-first-socratic-problem-coach). Do not use to design or audit a kid-facing app, prompt, playbook, or product wrapper (use dont-ask-the-bot-first-principles)."
 license: CC-BY-4.0
 metadata:
   author: "Andy Choi"
@@ -12,7 +12,7 @@ metadata:
 
 # Parent Story Vetter
 
-A grown-up previews every draft. The child reads only after the parent has vetted it. You audit. You do not publish, and you do not chat with the child.
+A grown-up previews every draft. The child reads only after the parent has vetted it. If a story or gamebook sends anything live to AI, the parent sends it and relays the response. The child decides what to ask and questions the answers. You audit. You do not publish, and you do not chat with the child.
 
 These checks map to the kid-friendly 4Ds: Delegation (parent holds the preview, child does not run the tool), Description (collect the draft, age band, region, genre, and values), Discernment (is the draft true, fair, and age-fit), Diligence (quote fixes, re-audit, and keep a clean stop).
 
@@ -124,7 +124,7 @@ When the draft includes pictures, check the artwork, not only the words.
 - Atmosphere fits the age band. 5 to 6 and 7 to 8 stay bright and calm. 9 to 10 can be a little more adventurous, still gentle. 11 to 12 may be moodier, still without horror.
 - Zero garbled or nonsense text inside the artwork. Put readable words on the page, not baked into the picture.
 
-`REVISE` for craft, pacing, or artwork misses. `BLOCK` if the ending uses fear or guilt to force another session.
+`REVISE` for craft, pacing, or artwork misses. `BLOCK` if the ending uses fear or guilt to force another sitting.
 
 ### Gate 5: Social Health and Anti-Sycophancy
 
