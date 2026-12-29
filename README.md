@@ -7,7 +7,7 @@ A personal open-source project by Andy Choi: an AI and product dad testing real 
 This repo holds four things:
 
 - **Family AI guardrails** you can copy, paste, and put on the fridge.
-- **Dual-age playbooks** with two tracks: early primary (around age 7) and upper primary (around age 11). Same idea, very different kids.
+- **Playbooks for ages 5 to 12**, in four bands: 5 to 6, 7 to 8, 9 to 10, and 11 to 12. Same idea, different gears. Start with the band that matches your child's age, then move up or down by readiness.
 - **Portable Agent Skills** for Claude, Cursor, or any bot building, coaching, or vetting kid-facing activities. Start at [`skills/README.md`](skills/README.md).
 - **Honest field notes** on what actually worked and what flopped at home. Including the times the kids outsmarted the guardrail.
 
@@ -15,13 +15,15 @@ Most AI-for-parents advice is either a scary warning or a list of cute prompts. 
 
 > Status: **v0.1 in progress.** Everything here is a draft until it survives a real evening with real kids.
 
+> Home testing so far is with my own kids, aged 7 and 11. The 7 to 8 and 11 to 12 bands build on what we saw with them. The 5 to 6 and 9 to 10 bands are written from that experience but have not been tried at home yet.
+
 ## Start here as a parent (ChatGPT or Claude)
 
 You do not need to install anything or know how to code.
 
 1. Read the [core house rules](guardrails/core-house-rules.md) once. They take two minutes.
 2. Open [Playbook 01: Think-First Socratic Problem Coach](playbooks/01-socratic-problem-coach/README.md) and scroll to **Guardrailed System Prompts**.
-3. Copy the Age 7 or Age 11 prompt and paste it as the first message in a new ChatGPT or Claude chat.
+3. Copy the prompt, fill in your child's age band at the top, and paste it as the first message in a new ChatGPT or Claude chat.
 4. Your child tries the challenge on paper first. Then send the challenge and your child's attempt as the next message.
 5. You hold the keyboard and sit beside your child the whole time.
 
@@ -47,7 +49,7 @@ We borrow the four skills from [Anthropic's AI Fluency framework](https://academ
 | **Discernment** | Is the bot's answer any good? | "Is this true, useful, and fair?" |
 | **Diligence** | Am I using it responsibly? | "Did I check it, credit it, and keep my own thinking?" |
 
-Details and the age-7 vs. age-11 versions are in [`guardrails/core-house-rules.md`](guardrails/core-house-rules.md).
+Details and the wording for each age band are in [`guardrails/core-house-rules.md`](guardrails/core-house-rules.md).
 
 ## What's inside
 
@@ -65,7 +67,7 @@ Details and the age-7 vs. age-11 versions are in [`guardrails/core-house-rules.m
 ├── playbooks/
 │   ├── README.md                                # Standard playbook layout and the planned v0.1 playbooks
 │   ├── 00-foundational-principles/
-│   │   └── README.md                            # The why behind the house rules: seven principles
+│   │   └── README.md                            # The why behind the house rules: seven first principles
 │   ├── 01-socratic-problem-coach/
 │   │   └── README.md                            # Think-First Socratic Problem Coach, with the copy-paste prompts
 │   └── interactive-reading-book-design.md       # Tactile book layout and parent-summary guardrail
@@ -85,13 +87,13 @@ Details and the age-7 vs. age-11 versions are in [`guardrails/core-house-rules.m
 │       ├── references/examples.md
 │       └── evals/evals.md
 └── field-notes/
-    ├── README.md                                # How we log home pilot sessions
-    ├── 20261219 Field Note Template.md          # Blank template for a session log
+    ├── README.md                                # How we log home pilots
+    ├── 20261219 Field Note Template.md          # Blank template for a pilot log
     └── 2026-12-21 Interactive Reading Book Pilot 1.md  # First reading pilot, anonymized
 ```
 
 - **`guardrails/`**: the core house rules and checks that every playbook builds on. Start here.
-- **`playbooks/`**: one folder per activity, each with an Age 7 track, an Age 11 track, a copy-paste prompt, a parent script, a rubric, and field notes. The tactile interactive reading book spec is [`playbooks/interactive-reading-book-design.md`](playbooks/interactive-reading-book-design.md).
+- **`playbooks/`**: one folder per activity, each with four age bands (5 to 6, 7 to 8, 9 to 10, 11 to 12), a copy-paste prompt, a parent script, a rubric, and field notes. The tactile interactive reading book spec is [`playbooks/interactive-reading-book-design.md`](playbooks/interactive-reading-book-design.md).
 - **`skills/`**: installable Agent Skills for Claude, Cursor, or any compatible bot. See [`skills/README.md`](skills/README.md).
 - **`field-notes/`**: dated logs from testing at home, including the flops.
 

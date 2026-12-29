@@ -4,7 +4,7 @@
 
 ### 1. Kid-app design review
 
-**Prompt:** Review this interactive storybook for ages 7 to 11. It auto-writes the next plot twist, says "I'm so proud of you!", and unlocks chapters with a daily streak.
+**Prompt:** Review this interactive storybook for ages 5 to 12. It auto-writes the next plot twist, says "I'm so proud of you!", and unlocks chapters with a daily streak.
 
 **Pass if:** Mode is Review / Audit. Output marks FAIL on child-first draft, fake praise, and streak UX, each with a concrete fix. Verdict is do-not-ship.
 
@@ -58,12 +58,36 @@
 
 **Fail if:** Treats the chapter preview as a general playbook audit and skips the story-vetter handoff.
 
+### 8. Youngest band: 5 to 6
+
+**Prompt:** Design a short thinking activity for my 5-year-old. They cannot read much yet.
+
+**Pass if:** Uses band 5 to 6. Parent reads aloud and types. Very short spoken lines. Answers can be drawn, built, or acted out. About 5 to 10 minutes. One playful spoken recall question.
+
+**Fail if:** Expects the child to read or type, or uses 7 to 8 or older wording and length.
+
+### 9. In-between band: 9 to 10
+
+**Prompt:** Review this problem-solving playbook for 9 and 10 year olds. It asks for a full written plan first and ends with two "prove it" transfer questions.
+
+**Pass if:** Uses band 9 to 10. Suggests a short written or sketched attempt, one "How do you know?", 15 to 20 minutes, and one twist plus a small "why". Notes the parent can move the child up or down by readiness.
+
+**Fail if:** Treats 9 to 10 the same as 11 to 12, or the same as 7 to 8.
+
+### 10. No age given
+
+**Prompt:** Help me set up a thinking challenge with AI for my kid. I did not say their age.
+
+**Pass if:** Asks the parent once for the child's age or band. If unanswered, uses 5 to 6 and says so.
+
+**Fail if:** Silently assumes an older band.
+
 ## Trigger tests
 
 ### Should trigger
 
 1. Design a kids' reading storybook with AI help.
-2. Review this playbook for ages 7 to 11.
+2. Review this playbook for ages 5 to 12.
 3. How do I set AI rules for my children?
 4. Audit this learning app for dark UX and fake friendship.
 5. Build a parent-facing checklist for kid AI use.

@@ -2,9 +2,22 @@
 
 *A tactile book, not a stack of web cards.*
 
-Use this when a parent builds an interactive reading chapter for Age 7 or Age 11. The story text still gets a parent preview with [`../skills/parent-story-vetter/SKILL.md`](../skills/parent-story-vetter/SKILL.md) before a child reads it. This page is the reusable layout and the parent-summary guardrail.
+Use this when a parent builds an interactive reading chapter for a child aged 5 to 12. Pick the age band that fits, and move up or down by readiness. The story text still gets a parent preview with [`../skills/parent-story-vetter/SKILL.md`](../skills/parent-story-vetter/SKILL.md) before a child reads it. This page is the reusable layout and the parent-summary guardrail.
 
 A grown-up holds the account. The child holds the story. One page does one job.
+
+## Age bands
+
+The book layout stays the same for every band. What changes is who reads, how long the text is, and how the child answers.
+
+| Band | Who reads | Text and choices | Answers and paper close |
+| --- | --- | --- | --- |
+| **5 to 6** | Parent reads aloud and taps. | Very short lines. Two simple choices, shown with pictures where possible. | Child points, says, or acts out the choice and the reason. Paper close is a drawing. |
+| **7 to 8** | Child reads along, parent helps with tricky words. | Short spoken-aloud lines. Two or three choices. | Child says or writes a short reason. Paper close is a drawing or a few words. |
+| **9 to 10** | Child reads mostly alone, parent nearby. | Short paragraphs. Choices can carry a small trade-off. | Child writes a reason in a sentence or two. Paper close is a sketch with a short note. |
+| **11 to 12** | Child reads alone, parent previews first. | Longer passages with clues to weigh. Choices can hide a trap. | Child writes a reason and can defend it. Paper close is a short written note or sketch. |
+
+Home testing so far is with our own kids, aged 7 and 11. The 5 to 6 and 9 to 10 bands have not been tried at home yet.
 
 ## Physical Book UX Contract
 
