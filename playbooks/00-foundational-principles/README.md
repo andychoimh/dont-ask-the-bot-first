@@ -1,6 +1,6 @@
-# Foundational Principles (v0.1)
+# First Principles (v0.1)
 
-*The why, before you run the first session.*
+*The why, before you try this with your kids.*
 
 The house rules tell you **what** to do. This page is **why** those rules exist, so you can hold the line when a tired kid (or a tired you) wants the bot to just finish the job.
 
@@ -10,7 +10,7 @@ Read this once. Then run [Playbook 01: Think-First Socratic Problem Coach](../01
 
 Portable agent skill: [`../../skills/dont-ask-the-bot-first-principles/SKILL.md`](../../skills/dont-ask-the-bot-first-principles/SKILL.md) is the companion file for Claude, Cursor, or any bot building or running kid-facing activities.
 
-> Status: **v0.1 draft.** These principles are ready for a first home session. They will get sharper after a real evening with real kids.
+> Status: **v0.1 draft.** These first principles are ready to try at home. They will get sharper after a real evening with real kids.
 
 ## The seven principles
 
@@ -53,7 +53,7 @@ Close the laptop. Ask them to teach it to you, or to a teddy bear, or to a sibli
 
 Honesty sits next to ownership. If they showed the work to a teacher or a friend, could they say which part was theirs and where the bot gave a nudge?
 
-After a sticky step, or right before you close, add a 1 to 2 question recall or twist check on the exact bit they stumbled on. Fast and playful. Ideally screen-shut. Age 7 gets one lightning question. Age 11 gets one or two transfer questions. This is ownership practice, not a worksheet.
+After a sticky step, or right before you close, add a 1 to 2 question recall or twist check on the exact bit they stumbled on. Fast and playful. Ideally screen-shut. Ages 5 to 6 get one playful spoken question, and ages 7 to 8 get one lightning question. Ages 9 to 10 get one twist with a small "why". Ages 11 to 12 get one or two transfer questions. This is ownership practice, not a worksheet.
 
 ### 5. Information is not experience
 
@@ -98,9 +98,14 @@ If you cannot tell which row you are in, ask one question: "Are we trying to thi
 
 Same principles, different gears by age. The seven ideas stay put. The gear changes.
 
-At **Age 7**, keep it playful and spoken. You type. Turns stay short. On a thinking task, "Tell me your guess first" is the whole rhythm. On a lookup, you still sit there, and you still ask "Does that sound right?" On making and games, keep hands on the bricks, the cards, or the drawing. Praise the try, even when the try is silly.
+Start with the band that matches your child's age. Move up or down by readiness.
 
-At **Age 11**, ask for a written first attempt on thinking tasks, then "prove it." They can push back when a hint is too easy or too vague. On lookups and explainers, they can drive more of the prompt, and they still check and teach it back. On planning and making, they can own more of the draft, and they still make the real-world call with you. Independence is the goal. You still hold the keyboard. You just talk less.
+| Band | How it runs | Thinking tasks | Lookups, making, and planning |
+| --- | --- | --- | --- |
+| **5 to 6** | Spoken and play-based. About 5 to 10 minutes. | You read the challenge aloud. They answer with words, a drawing, or by acting it out. You type. | You read the answer aloud. Ask "Does that sound right?" and check it together with a toy, a picture, or a book. |
+| **7 to 8** | Playful and spoken. 10 to 15 minutes. You type. Turns stay short. | "Tell me your guess first" is the whole rhythm. | You still sit there and ask "Does that sound right?" Keep hands on the bricks, cards, or drawing. Praise the try, even a silly one. |
+| **9 to 10** | In between. 15 to 20 minutes. They can read and write a little on their own. | They read the challenge and write or sketch a short first attempt. Ask "How do you know?" once. | They can help word the question. They check one part of the answer and say which part. On planning, they draft the list and you decide together. |
+| **11 to 12** | More independence. 20 to 30 minutes. | Written first attempt, then "prove it." They can push back when a hint is too easy or too vague. | They can drive more of the prompt, and still check and teach it back. They own more of the draft, and still make the real-world call with you. You hold the keyboard. You just talk less. |
 
 ## How this connects to the house rules
 
@@ -130,7 +135,7 @@ Principle 1 sets the room. Principle 2 sorts the job. Principles 5, 6, and 7 kee
 2. **What did the bot get wrong, miss, or make up?**
 3. **Can you explain the answer without the bot?**
 
-If they can answer all three, the AI was a thinking partner. If they cannot, slow down and try again together. The full wording, including the Age 7 and Age 11 versions, lives on the house-rules page.
+If they can answer all three, the AI was a thinking partner. If they cannot, slow down and try again together. The full wording for each age band lives on the house-rules page.
 
 ## Before Your First 20-Minute Session
 
@@ -146,7 +151,7 @@ A short checklist. Do this before anyone opens ChatGPT or Claude.
 - [ ] **Know when to stop.** About 20 minutes is enough for a first go. Stop if frustration spikes, if the bot starts doing the thinking, or if the clock says you are done. Ask one quick recall twist on the sticky bit, then close with the three "Show Your Work" questions, even if the challenge is unfinished. Stamp a thinking habit if they earned one. No streaks, no "one more round."
 - [ ] **Leave a one-line note.** What worked, what flopped. Field notes live in [`field-notes/README.md`](../../field-notes/README.md).
 
-Then open [Playbook 01](../01-socratic-problem-coach/README.md) and run the track that matches your child's age. That first playbook is for thinking, designing, and problem-solving, so the first attempt comes before the chat.
+Then open [Playbook 01](../01-socratic-problem-coach/README.md) and set the age band that fits your child. That first playbook is for thinking, designing, and problem-solving, so the first attempt comes before the chat.
 
 ---
 

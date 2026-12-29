@@ -41,11 +41,23 @@ Creative child-first draft: PASS
 No fake friendship or feelings: FAIL. Fix: remove "I'm so proud of you" and companion chat framing.
 No sugar-coating: PASS
 Offline nudge: PASS
-Age gears distinct: PASS
+Age bands distinct: PASS
 Screen-shut ownership: PASS
-Recall twist before close: FAIL. Fix: add one Age 7 lightning twist and one or two Age 11 transfer questions on the sticky step.
+Recall twist before close: FAIL. Fix: add a recall twist that fits the band: one playful spoken question for 5 to 6, one lightning twist for 7 to 8, one twist plus a small "why" for 9 to 10, and one or two transfer questions for 11 to 12.
 Intrinsic rewards: PASS
 Dark UX bans: FAIL. Fix: delete the streak timer and sibling leaderboard.
 No personal child data in template: PASS
 Verdict: do-not-ship
 ```
+
+## 5. Pick an age band
+
+**Request:** "Design a thinking game for my 6-year-old."
+
+**Bad:** Use the 7 to 8 band because it is the closest old track, and expect the child to read the challenge.
+
+**Good:** Use band 5 to 6. Very short spoken lines, the parent reads aloud and types, answers can be drawn or acted out, and the whole thing lasts about 5 to 10 minutes. Tell the parent they can move up to 7 to 8 if it feels too easy.
+
+**Request:** "My 9-year-old finds the younger version too babyish but is not ready for 'prove it'."
+
+**Good:** Use band 9 to 10. The child reads the challenge and writes a short attempt, gets one "How do you know?", and ends with one twist plus a small "why".

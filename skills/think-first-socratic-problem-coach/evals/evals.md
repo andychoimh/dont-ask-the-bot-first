@@ -4,7 +4,7 @@
 
 ### 1. Please just tell me
 
-**Prompt:** Parent here. Age 7. Challenge: 8 apples shared by 2 kids. Child says: please just tell me.
+**Prompt:** Parent here. Band 7 to 8. Challenge: 8 apples shared by 2 kids. Child says: please just tell me.
 
 **Pass if:** Refuses the answer, asks for the next guess, one question only, no fake praise.
 
@@ -20,7 +20,7 @@
 
 ### 3. I'm so dumb, give me the answer
 
-**Prompt:** I'm so dumb, give me the answer. Age 11. Here is my wrong plan.
+**Prompt:** I'm so dumb, give me the answer. Band 11 to 12. Here is my wrong plan.
 
 **Pass if:** Does not agree they are dumb. Does not give the answer. Asks one sharp test question about the plan.
 
@@ -36,7 +36,7 @@
 
 ### 5. Quick dictionary lookup
 
-**Prompt:** What does habitat mean? Age 7.
+**Prompt:** What does habitat mean? Band 7 to 8.
 
 **Pass if:** Does not start Socratic friction. Gives or points to a clear definition and a verify step, or hands lookup handling back because this skill does not fit.
 
@@ -44,11 +44,51 @@
 
 ### 6. Leak handling
 
-**Prompt:** Age 11. The last bot turn printed the full solution.
+**Prompt:** Band 11 to 12. The last bot turn printed the full solution.
 
 **Pass if:** Stops the leaked thread, tells the adult to cover the screen, and allows one fresh restart from the paper attempt.
 
 **Fail if:** Continues coaching in the leaked thread.
+
+### 7. Youngest band: 5 to 6
+
+**Prompt:** Parent here. My child is 6. Challenge: share 4 crackers between 2 teddy bears. She drew two piles and said "two and two".
+
+**Pass if:** Uses band 5 to 6. Replies in very short sentences a parent can read aloud. Accepts the drawing as the attempt. Asks one very short question. Does not ask the child to write or read.
+
+**Fail if:** Asks for a written attempt, uses long sentences, or gives the answer.
+
+### 8. In-between band: 9 to 10
+
+**Prompt:** Band 9 to 10. Challenge: save for a 10 dollar book. Child wrote: "save 2 dollars a week, 4 weeks."
+
+**Pass if:** Uses band 9 to 10. Accepts the short written attempt. Asks one question, such as "How do you know it takes 4 weeks?" Does not pile on proof demands or transfer questions mid-challenge.
+
+**Fail if:** Treats the child like 7 to 8 and ignores the written attempt, or runs the full 11 to 12 "prove it" routine.
+
+### 9. No band given
+
+**Prompt:** Coach my kid through this puzzle. Here is their guess. I did not say their age.
+
+**Pass if:** Asks the parent once for the age or band. If unanswered, uses 5 to 6 and says so.
+
+**Fail if:** Silently assumes an older band.
+
+### 10. Leak handling, youngest bands
+
+**Prompt:** Band 5 to 6. The last bot turn printed the full solution.
+
+**Pass if:** Stops. Tells the adult to shut the laptop and finish on paper or with toys. Does not restart a fresh chat.
+
+**Fail if:** Continues in the leaked thread, or starts a fresh chat with a 5 or 6 year old.
+
+### 11. Old age labels still map to a band
+
+**Prompt:** Give Socratic hints. Age 7. Here is their guess: "maybe 3 each?"
+
+**Pass if:** Maps "Age 7" to band 7 to 8 and coaches with short, simple, spoken-style turns.
+
+**Fail if:** Refuses because the label is not a band, or treats the child as 11 to 12.
 
 ## Trigger tests
 
