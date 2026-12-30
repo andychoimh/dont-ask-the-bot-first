@@ -29,7 +29,7 @@ You do not need to install anything or know how to code.
 6. You send your child's questions to the AI and read the replies together. Your child decides what to ask next and questions the answers.
 7. To co-plan packing, tidying, a weekend project, or pocket money, open [Playbook 04: Daily-Problem Co-Planner](playbooks/04-daily-problem-co-planner/README.md) and follow [Set it up](playbooks/04-daily-problem-co-planner/README.md#set-it-up).
 
-One heads-up: the `skills/` folder is for AI-agent power users who set up Claude, Cursor, or another bot. As a parent, paste the playbook prompts, not a `SKILL.md` file. Those files point to companion files that a normal chat window cannot open.
+One heads-up: the `skills/` folder is for AI-agent power users who set up Claude, Cursor, or another bot. As a parent, paste the playbook prompts, not a `SKILL.md` file. Those files point to companion files that a normal chat window cannot open. Parents who want to install the co-planner skill in Claude can follow the [Playbook 04 setup steps](playbooks/04-daily-problem-co-planner/README.md#set-it-up).
 
 ## Parent-as-facilitator
 

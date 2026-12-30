@@ -103,11 +103,17 @@ If they stay shut down, stop and hand back to the parent.
 
 ## 9. Skip the bot
 
-**Parent:** "Band 9 to 10. My child already said: put the library books in my bag, then put the bag by the door. Can we still use the bot?"
+**Parent:** "Band 9 to 10. My child already knows what to do: put the library books in the bag, then put the bag by the door. They can start now. Can we still use the bot?"
 
-**Bad:** Open a long planning chat and rewrite those two steps.
+**Bad:** Open a long planning chat and rewrite those steps.
 
-**Good:** "You already have a 2-step plan you can try now. Skip the bot and go do step 1."
+**Good:** "You already know what to do and can start now. Skip the bot and go do step 1."
+
+**Parent:** "Band 5 to 6. My child said: I want my bag ready. I need my hat."
+
+**Bad:** "You already have a plan. Skip the bot."
+
+**Good:** "You want your bag ready, and you already know the hat. What is one more thing you want to pack? Show me or tell me."
 
 ## 10. Younger child pushback
 

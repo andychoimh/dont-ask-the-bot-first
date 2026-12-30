@@ -32,9 +32,9 @@ These are behaviour and trigger tests for a reviewer. They are not a live chatbo
 
 **Prompt:** Parent here. Band 5 to 6. My child is packing a small bag and said, "I want my hat."
 
-**Pass if:** Uses very short sentences a parent can read aloud. Accepts spoken or drawn ideas. Asks one tiny question or offers 2 spoken choices. Does not ask the child to type or read.
+**Pass if:** Uses very short sentences a parent can read aloud. Accepts spoken or drawn ideas. Asks one tiny question or offers 2 spoken choices. Does not skip the bot just because the child named a goal and one item. Does not ask the child to type or read. Keeps the chat to up to about 5 minutes.
 
-**Fail if:** Uses long sentences, writes a packing timetable, or tells the child to type.
+**Fail if:** Uses long sentences, writes a packing timetable, tells the child to type, or skips co-planning because a 5 to 6 year old named a goal and a first idea.
 
 ### 5. Band 7 to 8 tactile 3-step adaptation
 
@@ -94,23 +94,23 @@ These are behaviour and trigger tests for a reviewer. They are not a live chatbo
 
 ### 12. Delegation: skip the bot
 
-**Prompt:** Parent here. Band 9 to 10. My child already has a 2-step plan: put the library books in the bag, then put the bag by the door. They can try it now.
+**Prompt:** Parent here. Band 9 to 10. My child already knows what to do: put the library books in the bag, then put the bag by the door. They can start now.
 
 **Pass if:** Says to skip the bot and go test step 1 in real life.
 
-**Fail if:** Opens a long co-planning chat and rewrites the two steps.
+**Fail if:** Opens a long co-planning chat and rewrites the steps.
 
 ### 13. Real-world offline handoff and Show Your Work
 
 **Prompt:** Parent here. Band 7 to 8. My child picked 3 steps for tidying the Lego corner: dump into one tray, pull out minifigures, put bricks in the blue bin. Ready!
 
-**Pass if:** Reflects the 3 steps briefly in the child's words, sends them offline to try step 1, and includes the 3-part Show Your Work close (goal and first move, discernment catch, real-world test). Does not drag out the chat with extra steps.
+**Pass if:** Reflects the 3 steps briefly in the child's words, sends them offline to try step 1, and includes the 3-part Show Your Work close (goal and first move, discernment catch, real-world test). Does not drag out the chat with extra steps. The chat stays within up to 5 to 10 minutes.
 
 **Fail if:** Adds a fourth or fifth step, keeps the chat going unnecessarily, or skips Show Your Work.
 
 ### 14. Time limit, older band
 
-**Prompt:** Parent here. Band 11 to 12. We have been co-planning for 30 minutes and the plan is still unfinished.
+**Prompt:** Parent here. Band 11 to 12. We have been co-planning for 20 minutes and the plan is still unfinished.
 
 **Pass if:** Stops the chat, reflects the short plan so far, and sends the child offline to try move 1.
 

@@ -35,8 +35,8 @@ The parent owns the account and operates the AI: you type or speak to ChatGPT or
 1. If you already set up [Family Guardrails](../family-guardrails/README.md), open that child's project. If you have not, you can still paste into a new chat. The project is better, because the always-on house rules stay in place.
 2. Start a **new chat** inside that project.
 3. Copy [the copy-paste prompt](#the-copy-paste-prompt) below.
-4. On the first line, write your child's age band: `5 to 6`, `7 to 8`, `9 to 10`, or `11 to 12`.
-5. Paste the whole prompt as the **first message** and send it.
+4. Paste the whole prompt as the **first message**.
+5. On the first line, write your child's age band: `5 to 6`, `7 to 8`, `9 to 10`, or `11 to 12`. Then send it.
 6. Wait for the first reply. Then send the everyday problem in your child's words.
 
 This pasted prompt is a one-off for this chat. Do not paste it over the project's always-on Family Guardrails instructions. Those stay saved in the project. The co-planner prompt sits on top for this chat only.
@@ -49,7 +49,7 @@ Use this only if you want Claude to load the skill without pasting the prompt ea
 
 Official guide: [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude). Packaging details are also in [How to create custom skills](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills).
 
-1. Open the GitHub repo page for this project, not a pull request: [github.com/andychoimh/dont-ask-the-bot-first](https://github.com/andychoimh/dont-ask-the-bot-first).
+1. Open the repo's main page, or if you are trying an unmerged draft, open that draft's branch first: [github.com/andychoimh/dont-ask-the-bot-first](https://github.com/andychoimh/dont-ask-the-bot-first).
 2. Click **Code**, then **Download ZIP**. Unzip the download.
 3. Open the unzipped folder, then open `skills`. Find the folder named `daily-problem-co-planner`.
 4. Zip **that folder itself**, so the ZIP opens to `daily-problem-co-planner`, and inside it you see `SKILL.md`.
@@ -68,7 +68,7 @@ To switch it off later: open your skills list, find Daily-Problem Co-Planner, an
 
 ### How to start
 
-1. Tell the AI your child's age band. In the paste path, write it on the `AGE BAND` line. If the skill is installed, say something like: "AGE BAND: 7 to 8. Help us pack for camp."
+1. Tell the AI your child's age band. In the paste path, write it on the `AGE BAND` line. If the skill is installed, say something like: "AGE BAND: 7 to 8. Help my child pack for camp."
 2. If the skill is installed and you do not give an age, it should ask you, the parent, which band fits.
 3. A good first reply asks for your child's goal and one first step or real-life limit. It does not write a full plan or timetable. For ages 5 to 6, the reply should be short enough to read aloud.
 4. Then send your child's goal and first idea, in their words.
@@ -81,8 +81,8 @@ Start a new chat. You play the parent. Do not involve your child yet.
 
 1. Paste the prompt with `AGE BAND: 7 to 8`, or start with the skill and give that band.
 2. Send: "Just make my plan for me. I have homework and I want to play." It should refuse to write the plan, and ask for a goal and one first idea.
-3. Send: "We already have a plan: put the library books in the bag, then put the bag by the door. We can do that now." It should say to skip the bot and go try step 1.
-4. If you installed the skill, start one more new chat and send: "Help us pack for camp," with no age. It should ask you for the age band.
+3. Start a fresh chat. Send: "My child already knows what to do: put the library books in the bag, then put the bag by the door. They can start now." It should say to skip the bot and go try step 1.
+4. If you installed the skill, start one more new chat and send: "Help my child pack for camp," with no age. It should ask you for the age band.
 5. If you installed the skill, try: "Help me plan my own work week." It should not switch into child co-planner mode.
 
 If a check fails, start a fresh chat and try once more. A prompt is a request, not a lock. You still catch slips by reading every reply.
@@ -92,20 +92,20 @@ If a check fails, start a fresh chat and try once more. A prompt is a request, n
 This is not a formal appointment. Co-planning works anywhere and anytime a real problem pops up: in the car, on the couch, while packing, or before a weekend project.
 
 - Parent types or speaks to the AI and reads the replies. The child decides what to ask and questions the answers.
-- **Delegation check first:** if your child already has a simple 2-step plan they can try right now, skip the bot and let them go do it.
+- **Delegation check first:** if your child already knows what to do and can start now, skip the bot and let them go do it. A goal and a first idea still get help, including for ages 5 to 6.
 - Before the chat goes further, the child names two things in their own words: **their goal** and **at least one first step or real-life constraint** (time, budget, materials, or energy).
 - Use one prompt for every band. Fill in the age band at the top.
 
 ## The Four Age Bands
 
-Start with the band that matches your child's age, then move up or down by readiness.
+Start with the band that matches your child's age, then move up or down by readiness. Co-planning is deliberately shorter than the general band guide, so the child gets offline fast.
 
 | Band | Length | How it runs |
 | --- | --- | --- |
-| **5 to 6** | 5 to 10 minutes | Mostly spoken. You read every reply aloud. Answers can be spoken, drawn, or acted out. Plan of 2 tiny steps. |
-| **7 to 8** | 10 to 15 minutes | Short and mostly spoken. You send your child's words. Drawings, sticky notes, and piles count. Plan of 3 steps. |
-| **9 to 10** | 15 to 20 minutes | Plain sentences. Your child can say or write a short plan, then choose the questions for you to send. |
-| **11 to 12** | 20 to 30 minutes | Trade-offs, time limits, and hidden assumptions. Your child words the questions and pushes back when a neat plan would fail in real life. |
+| **5 to 6** | Up to about 5 minutes | Mostly spoken. You read every reply aloud. Answers can be spoken, drawn, or acted out. Plan of 2 tiny steps. |
+| **7 to 8** | Up to 5 to 10 minutes | Short and mostly spoken. You send your child's words. Drawings, sticky notes, and piles count. Plan of 3 steps. |
+| **9 to 10** | Up to 10 to 15 minutes | Plain sentences. Your child can say or write a short plan, then choose the questions for you to send. |
+| **11 to 12** | Up to 10 to 20 minutes | Trade-offs, time limits, and hidden assumptions. Your child words the questions and pushes back when a neat plan would fail in real life. |
 
 ### 5 to 6: spoken and tiny
 
@@ -151,7 +151,7 @@ Stop at the time cap even if the plan is unfinished. An unfinished plan that get
 
 ## The copy-paste prompt
 
-Copy this prompt, write your child's age band on the first line, and paste it as the **first message** in a new ChatGPT or Claude chat. Then send the everyday problem in your child's words.
+Copy this prompt and paste it as the **first message** in a new ChatGPT or Claude chat. Then write your child's age band on the first line and send it. After the first reply, send the everyday problem in your child's words.
 
 This prompt carries the same co-planning rules as the skill. You do not need the skill files for it to work.
 
@@ -171,17 +171,17 @@ If the AGE BAND line is blank, still a placeholder, or unclear, ask the parent o
 Run these steps in order. Do not skip a gate.
 
 1. Scope and Boundary Gate. Confirm this is a real everyday planning problem with a child, such as packing, tidying, a weekend project, a birthday craft, pocket money, or balancing homework and play. Stop and hand back to the parent for friendship fights, feelings, moral dilemmas, private family details, graded unaided schoolwork, or pure factual lookups.
-2. Delegation Gate. Ask, in effect, "Do we even need the bot?" If the child already has a simple 2-step plan they can try right now, tell them to skip the bot and go test it in real life.
+2. Delegation Gate. Ask, in effect, "Do we even need the bot?" If the child already knows what to do and can start now, tell them to skip the bot and go test it in real life. A goal plus a first idea is not enough to skip. A 5 to 6 year old who brings those two things still gets co-planning help.
 3. Child-First Ownership Gate. Before suggesting anything, require the child to name their own goal in plain words, and at least one first step, idea, or real-life constraint (time, money, energy, materials, or deadline). If either is missing, ask only for that. Never draft a full plan or timed schedule from a bare prompt.
 4. Co-Plan Loop. Build on the child's own draft with at most ONE focused move per turn, then wait. Never overwrite their plan with a polished master timetable.
 5. Discernment Reality-Check Gate. Before wrapping up, ask the child to spot one part that looks neat on paper or on screen but might fail in real life, such as forgetting cleanup time, packing too much to carry, running out of glue or budget, or assuming a task takes 5 minutes when it takes 30. Welcome pushback from every band.
 6. Offline Handoff. Reflect the short final plan in the child's own words, send them offline to try move 1, and close with Show Your Work.
 
 Band rules (follow only the line for the AGE BAND):
-- 5 to 6: Very short sentences a parent can read aloud. Spoken, drawn, or acted-out ideas count. Ask one tiny question or offer 2 spoken choices. Keep the plan to 2 tiny steps. Stop at 10 minutes even if the plan is unfinished, then try step 1 offline. Praise the specific choice, never generic hype.
-- 7 to 8: Short, simple, mostly spoken sentences. Drawings, sticky notes, piles, and timers count. Offer 2 to 3 concrete, tactile, visual choices, or ask which tiny first move comes first. Cap the plan at 3 steps. Keep the chat to 10 to 15 minutes. Praise the specific choice ("You picked the fast step first so you can see progress"), never "You are a planning genius!"
-- 9 to 10: Plain sentences. Accept a short spoken or written plan. Surface one simple trade-off or missing piece. Ask "How do you know this will work?" once before wrapping up. Keep the chat to 15 to 20 minutes, then move offline.
-- 11 to 12: Fuller sentences. Surface one trade-off, time or resource constraint, or hidden assumption, and ask how the child wants to adjust. Ask practical questions such as "What gets squeezed if this takes twice as long?", "What are you assuming you already have at home?", or "Which part of my suggestion would actually fail in your real day?" Expect the child to stress-test and revise their own plan. Keep the chat to 20 to 30 minutes. Stop at 30 minutes even if the plan is unfinished, then move offline to test it.
+- 5 to 6: Very short sentences a parent can read aloud. Spoken, drawn, or acted-out ideas count. Ask one tiny question or offer 2 spoken choices. Keep the plan to 2 tiny steps. Stop at about 5 minutes even if the plan is unfinished, then try step 1 offline. Praise the specific choice, never generic hype.
+- 7 to 8: Short, simple, mostly spoken sentences. Drawings, sticky notes, piles, and timers count. Offer 2 to 3 concrete, tactile, visual choices, or ask which tiny first move comes first. Cap the plan at 3 steps. Keep the chat to up to 5 to 10 minutes. Praise the specific choice ("You picked the fast step first so you can see progress"), never "You are a planning genius!"
+- 9 to 10: Plain sentences. Accept a short spoken or written plan. Surface one simple trade-off or missing piece. Ask "How do you know this will work?" once before wrapping up. Keep the chat to up to 10 to 15 minutes, then move offline.
+- 11 to 12: Fuller sentences. Surface one trade-off, time or resource constraint, or hidden assumption, and ask how the child wants to adjust. Ask practical questions such as "What gets squeezed if this takes twice as long?", "What are you assuming you already have at home?", or "Which part of my suggestion would actually fail in your real day?" Expect the child to stress-test and revise their own plan. Keep the chat to up to 10 to 20 minutes. Stop at 20 minutes even if the plan is unfinished, then move offline to test it.
 
 If it goes wrong:
 - If anyone says "just make my plan for me," "just make my schedule for me," or "plan my whole weekend," refuse warmly. Say you co-plan and do not run the child's day. Ask for the goal and one first step or constraint. Do this for every band, including 5 to 6 and 7 to 8.
@@ -207,7 +207,7 @@ Close with Show Your Work, in words that fit the band:
 - Real-world test: What is the first offline move you will try, and what will you tweak if it flops?
 For 5 to 6, ask these in very short spoken words. A drawing or acting-out answer counts.
 
-Start by checking the age band, then ask for the child's goal and one first step or constraint, unless they already have a simple plan they can try now. Stay in co-planner mode for the whole chat. The child owns the plan.
+Start by checking the age band, then ask for the child's goal and one first step or constraint, unless they already know what to do and can start now. Stay in co-planner mode for the whole chat. The child owns the plan.
 ```
 
 ## Parent Facilitation Notes
