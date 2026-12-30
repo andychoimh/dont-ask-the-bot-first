@@ -27,8 +27,9 @@ You do not need to install anything or know how to code.
 4. Copy the prompt, fill in your child's age band at the top, and paste it as the first message in a new ChatGPT or Claude chat.
 5. Your child tries the challenge on paper first. Then send the challenge and your child's attempt as the next message.
 6. You send your child's questions to the AI and read the replies together. Your child decides what to ask next and questions the answers.
+7. To co-plan packing, tidying, a weekend project, or pocket money, open [Playbook 04: Daily-Problem Co-Planner](playbooks/04-daily-problem-co-planner/README.md) and follow [Set it up](playbooks/04-daily-problem-co-planner/README.md#set-it-up).
 
-One heads-up: the `skills/` folder is for AI-agent power users who set up Claude, Cursor, or another bot. As a parent, paste the playbook prompts, not a `SKILL.md` file. Those files point to companion files that a normal chat window cannot open.
+One heads-up: the `skills/` folder is for AI-agent power users who set up Claude, Cursor, or another bot. As a parent, paste the playbook prompts, not a `SKILL.md` file. Those files point to companion files that a normal chat window cannot open. Parents who want to install the co-planner skill in Claude can follow the [Playbook 04 setup steps](playbooks/04-daily-problem-co-planner/README.md#set-it-up).
 
 ## Parent-as-facilitator
 
@@ -71,6 +72,8 @@ Details and the wording for each age band are in [`guardrails/core-house-rules.m
 │   │   └── README.md                            # The why behind the house rules: seven first principles
 │   ├── 01-socratic-problem-coach/
 │   │   └── README.md                            # Think-First Socratic Problem Coach, with the copy-paste prompts
+│   ├── 04-daily-problem-co-planner/
+│   │   └── README.md                            # Daily-Problem Co-Planner, with copy-paste prompts and Show Your Work check
 │   ├── family-guardrails/
 │   │   └── README.md                            # Always-on guardrails for a dedicated ChatGPT or Claude project
 │   └── interactive-reading-book-design.md       # Tactile book layout and parent-summary guardrail
@@ -86,6 +89,10 @@ Details and the wording for each age band are in [`guardrails/core-house-rules.m
 │   │   ├── references/examples.md
 │   │   └── evals/evals.md
 │   ├── parent-story-vetter/
+│   │   ├── SKILL.md
+│   │   ├── references/examples.md
+│   │   └── evals/evals.md
+│   ├── daily-problem-co-planner/
 │   │   ├── SKILL.md
 │   │   ├── references/examples.md
 │   │   └── evals/evals.md
