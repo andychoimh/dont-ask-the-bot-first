@@ -1,6 +1,6 @@
-# Foundational Principles (v0.1)
+# First Principles (v0.1)
 
-*The why, before you run the first session.*
+*The why, before you try this with your kids.*
 
 The house rules tell you **what** to do. This page is **why** those rules exist, so you can hold the line when a tired kid (or a tired you) wants the bot to just finish the job.
 
@@ -10,13 +10,13 @@ Read this once. Then run [Playbook 01: Think-First Socratic Problem Coach](../01
 
 Portable agent skill: [`../../skills/dont-ask-the-bot-first-principles/SKILL.md`](../../skills/dont-ask-the-bot-first-principles/SKILL.md) is the companion file for Claude, Cursor, or any bot building or running kid-facing activities.
 
-> Status: **v0.1 draft.** These principles are ready for a first home session. They will get sharper after a real evening with real kids.
+> Status: **v0.1 draft.** These first principles are ready to try at home. They will get sharper after a real evening with real kids.
 
-## The seven principles
+## The seven first principles
 
-### 1. Parent holds the keyboard, kid holds the steering wheel
+### 1. Parent operates the AI, kid holds the steering wheel
 
-You sit next to your child. You log in. You type, or at least you hold the account. Your child does the thinking: the guess, the question, the "wait, that sounds wrong."
+You are with your child. You log in to your own account. You type or speak to the AI and read the responses together. Your child does the thinking: the guess, the question, the "wait, that sounds wrong."
 
 Major AI tools are not built for unsupervised kid use. ChatGPT is not meant for children under 13. Claude requires users to be 18 or older. So the grown-up stays in the chair. Co-piloting is the safety setup, and a curious parent in the room is still the best guardrail in the house.
 
@@ -53,7 +53,7 @@ Close the laptop. Ask them to teach it to you, or to a teddy bear, or to a sibli
 
 Honesty sits next to ownership. If they showed the work to a teacher or a friend, could they say which part was theirs and where the bot gave a nudge?
 
-After a sticky step, or right before you close, add a 1 to 2 question recall or twist check on the exact bit they stumbled on. Fast and playful. Ideally screen-shut. Age 7 gets one lightning question. Age 11 gets one or two transfer questions. This is ownership practice, not a worksheet.
+After a sticky step, or right before you close, add a 1 to 2 question recall or twist check on the exact bit they stumbled on. Fast and playful. Ideally screen-shut. Ages 5 to 6 get one playful spoken question, and ages 7 to 8 get one lightning question. Ages 9 to 10 get one twist with a small "why". Ages 11 to 12 get one or two transfer questions. This is ownership practice, not a worksheet.
 
 ### 5. Information is not experience
 
@@ -75,9 +75,9 @@ Never let a frictionless machine replace real human relationships, disagreement,
 
 ## Keep It Fun Without Dark UX
 
-Kids should want to come back because they got stronger, not because a streak guilted them. Reward thinking habits on paper or on the fridge: a messy first guess, catching a bot mistake, busting a stumble, teaching it back, testing an idea in the real world. Completing a session plus the recall check can unlock something meaningful, such as picking tomorrow's challenge or a 2-minute "Stump the Parent" round.
+Kids should want to come back because they got stronger, not because a streak guilted them. Reward thinking habits on paper or on the fridge: a messy first guess, catching a bot mistake, busting a stumble, teaching it back, testing an idea in the real world. Finishing an activity plus the recall check can unlock something meaningful, such as picking tomorrow's challenge or a 2-minute "Stump the Parent" round.
 
-Stop short of addictive design. No streak-guilt. No loot boxes or confetti for trivial clicks. No "just one more" loops. No sibling leaderboards. Every session ends on a clean, proud stopping point.
+Stop short of addictive design. No streak-guilt. No loot boxes or confetti for trivial clicks. No "just one more" loops. No sibling leaderboards. Every activity ends on a clean, proud stopping point.
 
 ## The 6 Ways Kids Actually Use AI (And Which Guardrail Applies)
 
@@ -96,15 +96,20 @@ If you cannot tell which row you are in, ask one question: "Are we trying to thi
 
 ## How this scales by age
 
-Same principles, different gears by age. The seven ideas stay put. The gear changes.
+Same first principles, different gears by age. The seven ideas stay put. The gear changes.
 
-At **Age 7**, keep it playful and spoken. You type. Turns stay short. On a thinking task, "Tell me your guess first" is the whole rhythm. On a lookup, you still sit there, and you still ask "Does that sound right?" On making and games, keep hands on the bricks, the cards, or the drawing. Praise the try, even when the try is silly.
+Start with the band that matches your child's age. Move up or down by readiness.
 
-At **Age 11**, ask for a written first attempt on thinking tasks, then "prove it." They can push back when a hint is too easy or too vague. On lookups and explainers, they can drive more of the prompt, and they still check and teach it back. On planning and making, they can own more of the draft, and they still make the real-world call with you. Independence is the goal. You still hold the keyboard. You just talk less.
+| Band | How it runs | Thinking tasks | Lookups, making, and planning |
+| --- | --- | --- | --- |
+| **5 to 6** | Spoken and play-based. About 5 to 10 minutes. | You read the challenge aloud. They answer with words, a drawing, or by acting it out. You type. | You read the answer aloud. Ask "Does that sound right?" and check it together with a toy, a picture, or a book. |
+| **7 to 8** | Playful and spoken. 10 to 15 minutes. You type. Turns stay short. | "Tell me your guess first" is the whole rhythm. | You still sit there and ask "Does that sound right?" Keep hands on the bricks, cards, or drawing. Praise the try, even a silly one. |
+| **9 to 10** | In between. 15 to 20 minutes. They can read and write a little on their own. | They read the challenge and write or sketch a short first attempt. Ask "How do you know?" once. | They can help word the question. They check one part of the answer and say which part. On planning, they draft the list and you decide together. |
+| **11 to 12** | More independence. 20 to 30 minutes. | Written first attempt, then "prove it." They can push back when a hint is too easy or too vague. | They can decide and word more of the questions, which you send to the AI, and still check and teach it back. They own more of the draft, and still make the real-world call with you. You still operate the AI. You just talk less. |
 
 ## How this connects to the house rules
 
-Every session still starts from [`guardrails/core-house-rules.md`](../../guardrails/core-house-rules.md). This page does not replace that one-pager. It explains why those lines are worth saying out loud.
+Every time you bring the bot into a conversation, start from [`guardrails/core-house-rules.md`](../../guardrails/core-house-rules.md). This page does not replace that one-pager. It explains why those lines are worth saying out loud.
 
 Principle 1 sets the room. Principle 2 sorts the job. Principles 5, 6, and 7 keep AI in its lane: helper for information, never a substitute for experience, conscience, or people. The six uses above are how those principles show up on a Tuesday evening.
 
@@ -124,15 +129,15 @@ Principle 1 sets the room. Principle 2 sorts the job. Principles 5, 6, and 7 kee
 - **Discernment:** Is the bot's answer any good? This is "fluency is not truth" in one question.
 - **Diligence:** Did they check it, credit it, and keep their own thinking? This is the screen-shut test. It is also how you stay honest about what the bot helped with.
 
-**The 3-question "Show Your Work" check** is how you close. Ask it at the end of any session that opened a chat:
+**The 3-question "Show Your Work" check** is how you close. Ask it at the end whenever you opened a chat:
 
 1. **What did you think before the bot?** On a thinking task, this is the first guess. On a lookup, ask what they wanted to find out, and why. On making, ask what the vision was.
 2. **What did the bot get wrong, miss, or make up?**
 3. **Can you explain the answer without the bot?**
 
-If they can answer all three, the AI was a thinking partner. If they cannot, slow down and try again together. The full wording, including the Age 7 and Age 11 versions, lives on the house-rules page.
+If they can answer all three, the AI was a thinking partner. If they cannot, slow down and try again together. The full wording for each age band lives on the house-rules page.
 
-## Before Your First 20-Minute Session
+## Before Your First Try
 
 A short checklist. Do this before anyone opens ChatGPT or Claude.
 
@@ -141,12 +146,12 @@ A short checklist. Do this before anyone opens ChatGPT or Claude.
 - [ ] **Thinking, designing, or planning: try first.** Paper, bricks, or a rough draft on the table. The bot stays closed until a first attempt exists. If they solve it, or your 30-second nudge unsticks them, celebrate and leave the laptop shut.
 - [ ] **Lookup or explainer: skip the fake struggle.** Ask clearly. Then check the answer against a book, a trusted page, a measurement, or a grown-up, and have your child say it back.
 - [ ] **Say the rules out loud.** Brain first on thinking work. Check the bot. Teach it back. Keep it short.
-- [ ] **You hold the keyboard.** Your account. Your chair. Your child talks, writes, builds, and decides what to try next.
+- [ ] **You operate the AI.** Your account. You send the messages and read the replies together. Your child talks, writes, builds, chooses what to ask, and decides what to try next.
 - [ ] **Agree what the bot is for.** A coach on a thinking task: one question or one small hint, never the finished answer. A helper on a lookup: a clear explanation you still verify. A sparring partner on making: ideas, never the author. A tool in every case. Never a friend, never the family conscience.
 - [ ] **Know when to stop.** About 20 minutes is enough for a first go. Stop if frustration spikes, if the bot starts doing the thinking, or if the clock says you are done. Ask one quick recall twist on the sticky bit, then close with the three "Show Your Work" questions, even if the challenge is unfinished. Stamp a thinking habit if they earned one. No streaks, no "one more round."
 - [ ] **Leave a one-line note.** What worked, what flopped. Field notes live in [`field-notes/README.md`](../../field-notes/README.md).
 
-Then open [Playbook 01](../01-socratic-problem-coach/README.md) and run the track that matches your child's age. That first playbook is for thinking, designing, and problem-solving, so the first attempt comes before the chat.
+Then open [Playbook 01](../01-socratic-problem-coach/README.md) and set the age band that fits your child. That first playbook is for thinking, designing, and problem-solving, so the first attempt comes before the chat.
 
 ---
 

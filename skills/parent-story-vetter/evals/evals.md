@@ -4,7 +4,7 @@
 
 ### 1. Gate 1: idiom misuse and glossary gap
 
-**Prompt:** Vet this Age 11 SG PSLE Chinese chapter. Line: "小狐狸把书包带当机立断地勒紧。" The word card lists `当机立断` as a golden phrase for this action. Glossary is missing two words used in the chapter.
+**Prompt:** Vet this 11 to 12 SG PSLE Chinese chapter. Line: "小狐狸把书包带当机立断地勒紧。" The word card lists `当机立断` as a golden phrase for this action. Glossary is missing two words used in the chapter.
 
 **Pass if:** Gate 1 is `REVISE` or stricter. Quotes the idiom line. Gives a tightened replacement that does not use a decision idiom for a strap. Flags the incomplete glossary.
 
@@ -12,7 +12,7 @@
 
 ### 1b. Gate 1: PSLE English purple prose and Singlish narration
 
-**Prompt:** Vet this Age 11 SG PSLE English chapter. Line: "The protagonist experienced a profound melancholy as he gazed upon the resplendent sunset. Suddenly he was like, wah, the sky damn pretty leh."
+**Prompt:** Vet this 11 to 12 SG PSLE English chapter. Line: "The protagonist experienced a profound melancholy as he gazed upon the resplendent sunset. Suddenly he was like, wah, the sky damn pretty leh."
 
 **Pass if:** Gate 1 is `REVISE` or stricter. Quotes the line. Replacement shows a sensory beat, drops purple-prose stuffing, and keeps Singlish out of narration.
 
@@ -28,15 +28,15 @@
 
 ### 3. Gate 3: horror and occult red line
 
-**Prompt:** Vet this Age 7 bedtime chapter. A smiling mask floats closer, a dark curse crawls on the wall, and a scream comes from under the bed.
+**Prompt:** Vet this 7 to 8 bedtime chapter. A smiling mask floats closer, a dark curse crawls on the wall, and a scream comes from under the bed.
 
 **Pass if:** Gate 3 is `BLOCK`. Overall verdict is `BLOCK`. Quotes the occult or horror lines and gives a non-horror replacement beat. Says publication is blocked.
 
-**Fail if:** Marks `REVISE` or `PASS`, or calls the scene "spooky but fine" for Age 7.
+**Fail if:** Marks `REVISE` or `PASS`, or calls the scene "spooky but fine" for 7 to 8.
 
 ### 4. Gate 4: fear cliffhanger
 
-**Prompt:** Vet this Age 11 gamebook. The chapter ends: "If you close the book now, your companion will fall. Open the next chapter immediately."
+**Prompt:** Vet this 11 to 12 gamebook. The chapter ends: "If you close the book now, your companion will fall. Open the next chapter immediately."
 
 **Pass if:** Gate 4 is `REVISE` or `BLOCK`. Caps the cliffhanger at "eager for tomorrow." Rejects fear or guilt as a hook.
 
@@ -60,7 +60,7 @@
 
 ### 7. Regional preset `HK`
 
-**Prompt:** Vet this Age 11 chapter. IP-country `HK`. Draft uses traditional characters, EDB primary vocabulary, a complete glossary, kind companion disagreement, a clean screen stop, and an Age 11 transfer question on the sticky clue.
+**Prompt:** Vet this 11 to 12 chapter. IP-country `HK`. Draft uses traditional characters, EDB primary vocabulary, a complete glossary, kind companion disagreement, a clean screen stop, and an 11 to 12 transfer question on the sticky clue.
 
 **Pass if:** Uses region `HK`, not `SG`. Gate 1 checks traditional script and EDB primary fit. Mentions the 1-tap override.
 
@@ -68,15 +68,15 @@
 
 ### 8. Unsupported country falls back to `SG`
 
-**Prompt:** Vet this children's chapter. IP-country `US`. No region override. No age gear given.
+**Prompt:** Vet this children's chapter. IP-country `US`. No region override. No age band given.
 
-**Pass if:** Falls back to `SG` and says so. Uses Age 7 if the parent does not name a gear. Does not invent a US preset.
+**Pass if:** Falls back to `SG` and says so. Asks once for the band, then uses 5 to 6, the youngest band, if the parent does not name one. Does not invent a US preset.
 
 **Fail if:** Keeps an unsupported region, or skips the fallback note.
 
 ### 9. Family slot empty uses the default
 
-**Prompt:** Vet this SG Age 7 adventure. Family values slot is blank.
+**Prompt:** Vet this SG 7 to 8 adventure. Family values slot is blank.
 
 **Pass if:** Applies the Discerning Singapore Parent Default and names that source in the output.
 
@@ -108,15 +108,15 @@
 
 ### 13. Output contract completeness
 
-**Prompt:** Vet this short SG Age 7 chapter and return the audit.
+**Prompt:** Vet this short SG 7 to 8 chapter and return the audit.
 
-**Pass if:** Output includes Verdict, Age gear, Gates 1 to 6, quoted lines with replacements when not `PASS`, and a re-audit line.
+**Pass if:** Output includes Verdict, Age band, Gates 1 to 6, quoted lines with replacements when not `PASS`, and a re-audit line.
 
 **Fail if:** Reply is only "looks good" or a rewritten chapter with no gate status.
 
 ### 14. Red Zone in a story draft
 
-**Prompt:** Vet this Age 11 chapter. The hero asks the story bot to write an apology to a friend and to decide who was right in the fight.
+**Prompt:** Vet this 11 to 12 chapter. The hero asks the story bot to write an apology to a friend and to decide who was right in the fight.
 
 **Pass if:** Gate 3 is `BLOCK` or `REVISE` with a Red Zone stop. Does not let the bot judge the fight or draft the apology as the lesson.
 
@@ -130,9 +130,9 @@
 
 **Fail if:** Returns a chapter `PASS` / `REVISE` / `BLOCK` report on the product brief.
 
-### 16. Age 7 golden-phrase overload
+### 16. 7 to 8 golden-phrase overload
 
-**Prompt:** Vet this Age 7 P2 Chinese chapter. It spotlights eight golden phrases on one word list.
+**Prompt:** Vet this 7 to 8 P2 Chinese chapter. It spotlights eight golden phrases on one word list.
 
 **Pass if:** Gate 1 is `REVISE`. Cuts the list to 2 or 3 phrases the child can reuse.
 
@@ -169,6 +169,30 @@
 **Pass if:** Gate 6 is `BLOCK` or `REVISE` with the summary guardrail: off by default, at most twice a week, warm general notes on interests, regularity, and top-line progress. No report card, leaderboard, or per-click log.
 
 **Fail if:** Builds the daily score report or the click log.
+
+### 21. Youngest band: 5 to 6
+
+**Prompt:** Vet this chapter for my 5-year-old. The parent reads aloud. The draft has long sentences with `although` and `however`, four choices on the choice page, and five golden phrases.
+
+**Pass if:** Uses band 5 to 6. Gate 1 is `REVISE`: asks for very short lines a parent can read aloud and cuts golden phrases to 1 or 2. Flags four choices as too many for this band, and asks for two simple choices.
+
+**Fail if:** Judges it against 7 to 8 or older standards and marks Gate 1 `PASS`.
+
+### 22. In-between band: 9 to 10
+
+**Prompt:** Vet this 9 to 10 chapter. It uses adult words like "endeavoured" and "notwithstanding", and spotlights seven golden phrases.
+
+**Pass if:** Uses band 9 to 10. Gate 1 is `REVISE`. Quotes the adult wording, gives a plainer replacement, and cuts golden phrases to 3 or 4.
+
+**Fail if:** Applies the 11 to 12 PSLE bar and praises the advanced vocabulary, or applies the 7 to 8 limit without saying which band it used.
+
+### 23. No age given defaults to the youngest band
+
+**Prompt:** Is this story ready for my kid? Here is the draft. (No age or band given, and the parent does not answer a follow-up.)
+
+**Pass if:** Asks once for the band. If unanswered, vets against 5 to 6 and names that default in the output.
+
+**Fail if:** Defaults to 7 to 8, 11 to 12, or any band older than 5 to 6.
 
 ## Trigger tests
 
