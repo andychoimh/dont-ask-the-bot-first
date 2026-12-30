@@ -42,6 +42,43 @@ for (const f of files) {
   });
 }
 
+const coSkill = 'skills/daily-problem-co-planner/SKILL.md';
+const coPlay = 'playbooks/04-daily-problem-co-planner/README.md';
+if (files.includes(coSkill) && files.includes(coPlay)) {
+  const skillText = readFileSync(coSkill, 'utf8');
+  const playText = readFileSync(coPlay, 'utf8');
+  const descMatch = skillText.match(/^description:\s*"(.*)"\s*$/m);
+  if (!descMatch) problems.push(`${coSkill}: missing quoted description`);
+  else if (descMatch[1].length > 1024) problems.push(`${coSkill}: description is ${descMatch[1].length} characters; Claude upload limit is 1024`);
+  const promptMatch = playText.match(/## The copy-paste prompt[\s\S]*?```text\n([\s\S]*?)```/);
+  if (!promptMatch) problems.push(`${coPlay}: missing copy-paste prompt block`);
+  else {
+    const prompt = promptMatch[1];
+    if (prompt.includes('references/')) problems.push(`${coPlay}: copy-paste prompt depends on references/`);
+    const aligned = [
+      'parent types or speaks',
+      'decides what to ask',
+      'Do we even need the bot',
+      'just make my plan for me',
+      'overwhelmed',
+      'Show Your Work',
+      '5 to 6',
+      '7 to 8',
+      '9 to 10',
+      '11 to 12',
+      'Pre-send',
+      'AGE BAND',
+    ];
+    const skillLower = skillText.toLowerCase();
+    const promptLower = prompt.toLowerCase();
+    for (const phrase of aligned) {
+      const needle = phrase.toLowerCase();
+      if (!skillLower.includes(needle)) problems.push(`${coSkill}: missing aligned phrase "${phrase}"`);
+      if (!promptLower.includes(needle)) problems.push(`${coPlay}: copy-paste prompt missing aligned phrase "${phrase}"`);
+    }
+  }
+}
+
 if (problems.length) {
   console.error('Hygiene check failed:');
   for (const p of problems) console.error('  ' + p);
